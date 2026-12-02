@@ -340,7 +340,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5050,Blackmud Creek Ravine,park|city,1.0,0.0,1.0,400,1.0,800,,1.0,73,too_few_homes
 5050,Blackmud Creek Ravine,park|private,1.0,0.0,1.0,400,1.0,800,,1.0,73,too_few_homes
 1111,Blatchford Area,playground,248.0,227.0,1.0,400,1.0,800,1.0,1.0,185,no_gap
-1111,Blatchford Area,park,248.0,227.0,1.0,400,1.0,800,1.0,1.0,128,no_gap
+1111,Blatchford Area,park,248.0,227.0,1.0,400,1.0,800,1.0,1.0,76,no_gap
 1111,Blatchford Area,transit_stop,248.0,227.0,0.8548,400,1.0,800,0.8414,1.0,299,no_gap
 1111,Blatchford Area,community_centre,248.0,227.0,0.0,800,1.0,1600,0.0,0.0,1299,gap_check
 1111,Blatchford Area,rec_centre,248.0,227.0,1.0,2000,1.0,5000,1.0,1.0,1113,no_gap
@@ -348,7 +348,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 1111,Blatchford Area,playground|city,248.0,227.0,1.0,400,1.0,800,1.0,1.0,185,no_gap
 1111,Blatchford Area,playground|private,248.0,227.0,1.0,400,1.0,800,1.0,1.0,185,no_gap
 1111,Blatchford Area,park|city,248.0,227.0,0.0,400,0.9073,800,0.0,0.0,578,gap_check
-1111,Blatchford Area,park|private,248.0,227.0,1.0,400,1.0,800,1.0,1.0,128,no_gap
+1111,Blatchford Area,park|private,248.0,227.0,1.0,400,1.0,800,1.0,1.0,76,no_gap
 5060,Blue Quill,playground,1585.0,0.0,0.8562,400,1.0,800,,0.8562,332,no_gap
 5060,Blue Quill,park,1585.0,0.0,1.0,400,1.0,800,,1.0,194,no_gap
 5060,Blue Quill,transit_stop,1585.0,0.0,1.0,400,1.0,800,,1.0,107,no_gap
@@ -440,7 +440,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5090,Brookside,park|city,700.0,6.0,1.0,400,1.0,800,1.0,1.0,101,no_gap
 5090,Brookside,park|private,700.0,6.0,1.0,400,1.0,800,1.0,1.0,90,no_gap
 5100,Bulyea Heights,playground,1281.0,0.0,0.3115,400,0.8993,800,,0.3115,500,gap
-5100,Bulyea Heights,park,1281.0,0.0,1.0,400,1.0,800,,1.0,107,no_gap
+5100,Bulyea Heights,park,1281.0,0.0,1.0,400,1.0,800,,1.0,135,no_gap
 5100,Bulyea Heights,transit_stop,1281.0,0.0,0.9563,400,1.0,800,,0.9563,143,no_gap
 5100,Bulyea Heights,community_centre,1281.0,0.0,0.3208,800,1.0,1600,,0.3208,921,gap
 5100,Bulyea Heights,rec_centre,1281.0,0.0,0.4957,2000,1.0,5000,,0.4957,2010,gap
@@ -448,7 +448,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5100,Bulyea Heights,playground|city,1281.0,0.0,0.3115,400,0.7892,800,,0.3115,525,gap
 5100,Bulyea Heights,playground|private,1281.0,0.0,0.3115,400,0.8993,800,,0.3115,500,gap
 5100,Bulyea Heights,park|city,1281.0,0.0,0.9555,400,1.0,800,,0.9555,168,no_gap
-5100,Bulyea Heights,park|private,1281.0,0.0,1.0,400,1.0,800,,1.0,107,no_gap
+5100,Bulyea Heights,park|private,1281.0,0.0,1.0,400,1.0,800,,1.0,135,no_gap
 6110,CPR Irvine,playground,89.0,0.0,0.0,400,1.0,800,,0.0,469,too_few_homes
 6110,CPR Irvine,park,89.0,0.0,1.0,400,1.0,800,,1.0,56,too_few_homes
 6110,CPR Irvine,transit_stop,89.0,0.0,1.0,400,1.0,800,,1.0,97,too_few_homes
@@ -549,14 +549,14 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 3080,Canossa,playground|private,1040.0,0.0,0.7019,400,1.0,800,,0.7019,348,no_gap
 3080,Canossa,park|city,1040.0,0.0,0.8385,400,1.0,800,,0.8385,226,no_gap
 3080,Canossa,park|private,1040.0,0.0,0.8385,400,1.0,800,,0.8385,226,no_gap
-6061,Capilano,playground,1098.0,13.0,0.5656,400,1.0,800,0.7692,0.5631,372,no_gap
+6061,Capilano,playground,1098.0,13.0,0.5647,400,1.0,800,0.7692,0.5622,372,no_gap
 6061,Capilano,park,1098.0,13.0,1.0,400,1.0,800,1.0,1.0,80,no_gap
 6061,Capilano,transit_stop,1098.0,13.0,1.0,400,1.0,800,1.0,1.0,150,no_gap
 6061,Capilano,community_centre,1098.0,13.0,0.9517,800,1.0,1600,1.0,0.9512,505,no_gap
 6061,Capilano,rec_centre,1098.0,13.0,1.0,2000,1.0,5000,1.0,1.0,773,no_gap
 6061,Capilano,library,1098.0,13.0,0.7523,2000,1.0,5000,1.0,0.7493,1700,no_gap
 6061,Capilano,playground|city,1098.0,13.0,0.48,400,1.0,800,0.6923,0.4774,411,gap
-6061,Capilano,playground|private,1098.0,13.0,0.5656,400,1.0,800,0.7692,0.5631,372,no_gap
+6061,Capilano,playground|private,1098.0,13.0,0.5647,400,1.0,800,0.7692,0.5622,372,no_gap
 6061,Capilano,park|city,1098.0,13.0,1.0,400,1.0,800,1.0,1.0,86,no_gap
 6061,Capilano,park|private,1098.0,13.0,1.0,400,1.0,800,1.0,1.0,80,no_gap
 3090,Carlisle,playground,1238.0,0.0,0.4548,400,1.0,800,,0.4548,412,gap
@@ -600,7 +600,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 2130,Casselman,park|city,1337.0,0.0,0.9978,400,1.0,800,,0.9978,150,no_gap
 2130,Casselman,park|private,1337.0,0.0,1.0,400,1.0,800,,1.0,80,no_gap
 5467,Cavanagh,playground,1427.0,731.0,0.4639,400,0.9986,800,0.4651,0.4626,468,gap_check
-5467,Cavanagh,park,1427.0,731.0,1.0,400,1.0,800,1.0,1.0,91,no_gap
+5467,Cavanagh,park,1427.0,731.0,1.0,400,1.0,800,1.0,1.0,90,no_gap
 5467,Cavanagh,transit_stop,1427.0,731.0,0.9439,400,1.0,800,0.9124,0.977,196,no_gap
 5467,Cavanagh,community_centre,1427.0,731.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap_check
 5467,Cavanagh,rec_centre,1427.0,731.0,0.0631,2000,1.0,5000,0.1231,0.0,2545,gap_check
@@ -608,7 +608,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5467,Cavanagh,playground|city,1427.0,731.0,0.4639,400,0.9685,800,0.4651,0.4626,468,gap_check
 5467,Cavanagh,playground|private,1427.0,731.0,0.4639,400,0.9986,800,0.4651,0.4626,468,gap_check
 5467,Cavanagh,park|city,1427.0,731.0,1.0,400,1.0,800,1.0,1.0,106,no_gap
-5467,Cavanagh,park|private,1427.0,731.0,1.0,400,1.0,800,1.0,1.0,91,no_gap
+5467,Cavanagh,park|private,1427.0,731.0,1.0,400,1.0,800,1.0,1.0,90,no_gap
 1030,Central McDougall,playground,1875.0,4.0,0.9323,400,1.0,800,1.0,0.9321,166,no_gap
 1030,Central McDougall,park,1875.0,4.0,1.0,400,1.0,800,1.0,1.0,81,no_gap
 1030,Central McDougall,transit_stop,1875.0,4.0,1.0,400,1.0,800,1.0,1.0,126,no_gap
@@ -630,7 +630,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 3120,Chambery,park|city,910.0,9.0,0.9451,400,1.0,800,1.0,0.9445,251,no_gap
 3120,Chambery,park|private,910.0,9.0,1.0,400,1.0,800,1.0,1.0,125,no_gap
 5471,Chappelle,playground,5966.0,2099.0,0.534,400,0.9222,800,0.3988,0.6074,409,no_gap
-5471,Chappelle,park,5966.0,2099.0,0.9987,400,1.0,800,0.9962,1.0,104,no_gap
+5471,Chappelle,park,5966.0,2099.0,0.9982,400,1.0,800,0.9948,1.0,110,no_gap
 5471,Chappelle,transit_stop,5966.0,2099.0,0.9519,400,1.0,800,0.919,0.9697,165,no_gap
 5471,Chappelle,community_centre,5966.0,2099.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap_check
 5471,Chappelle,rec_centre,5966.0,2099.0,0.3605,2000,1.0,5000,0.323,0.3809,2344,gap_check
@@ -638,7 +638,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5471,Chappelle,playground|city,5966.0,2099.0,0.4739,400,0.9202,800,0.3335,0.55,438,gap_check
 5471,Chappelle,playground|private,5966.0,2099.0,0.534,400,0.9222,800,0.3988,0.6074,409,no_gap
 5471,Chappelle,park|city,5966.0,2099.0,0.9739,400,1.0,800,0.9943,0.9628,144,no_gap
-5471,Chappelle,park|private,5966.0,2099.0,0.9987,400,1.0,800,0.9962,1.0,104,no_gap
+5471,Chappelle,park|private,5966.0,2099.0,0.9982,400,1.0,800,0.9948,1.0,110,no_gap
 6661,Charlesworth,playground,3227.0,665.0,0.5507,400,0.9861,800,0.5729,0.5449,326,no_gap
 6661,Charlesworth,park,3227.0,665.0,0.9991,400,1.0,800,1.0,0.9988,166,no_gap
 6661,Charlesworth,transit_stop,3227.0,665.0,0.9879,400,1.0,800,0.9414,1.0,159,no_gap
@@ -1140,7 +1140,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 3200,Glenora,park|city,1551.0,83.0,1.0,400,1.0,800,1.0,1.0,105,no_gap
 3200,Glenora,park|private,1551.0,83.0,1.0,400,1.0,800,1.0,1.0,105,no_gap
 5578,Glenridding Heights,playground,1881.0,371.0,0.4833,400,0.9357,800,0.1779,0.5583,400,gap
-5578,Glenridding Heights,park,1881.0,371.0,1.0,400,1.0,800,1.0,1.0,119,no_gap
+5578,Glenridding Heights,park,1881.0,371.0,1.0,400,1.0,800,1.0,1.0,121,no_gap
 5578,Glenridding Heights,transit_stop,1881.0,371.0,0.9447,400,1.0,800,0.8464,0.9689,171,no_gap
 5578,Glenridding Heights,community_centre,1881.0,371.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap
 5578,Glenridding Heights,rec_centre,1881.0,371.0,0.0,2000,1.0,5000,0.0,0.0,4179,gap
@@ -1148,7 +1148,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5578,Glenridding Heights,playground|city,1881.0,371.0,0.4833,400,0.9357,800,0.1779,0.5583,400,gap
 5578,Glenridding Heights,playground|private,1881.0,371.0,0.4833,400,0.9357,800,0.1779,0.5583,400,gap
 5578,Glenridding Heights,park|city,1881.0,371.0,0.8841,400,1.0,800,0.9272,0.8735,223,no_gap
-5578,Glenridding Heights,park|private,1881.0,371.0,1.0,400,1.0,800,1.0,1.0,119,no_gap
+5578,Glenridding Heights,park|private,1881.0,371.0,1.0,400,1.0,800,1.0,1.0,121,no_gap
 5579,Glenridding Ravine,playground,2035.0,1636.0,0.2693,400,0.6467,800,0.28,0.2256,640,gap_check
 5579,Glenridding Ravine,park,2035.0,1636.0,0.999,400,1.0,800,1.0,0.995,83,no_gap
 5579,Glenridding Ravine,transit_stop,2035.0,1636.0,0.8963,400,0.999,800,0.8741,0.9875,213,no_gap
@@ -1270,7 +1270,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 3210,Grovenor,park|city,1101.0,122.0,1.0,400,1.0,800,1.0,1.0,168,no_gap
 3210,Grovenor,park|private,1101.0,122.0,1.0,400,1.0,800,1.0,1.0,168,no_gap
 5610,Haddow,playground,1589.0,2.0,0.4191,400,0.9918,800,0.0,0.4197,427,gap
-5610,Haddow,park,1589.0,2.0,1.0,400,1.0,800,1.0,1.0,141,no_gap
+5610,Haddow,park,1589.0,2.0,1.0,400,1.0,800,1.0,1.0,145,no_gap
 5610,Haddow,transit_stop,1589.0,2.0,0.9799,400,1.0,800,1.0,0.9798,153,no_gap
 5610,Haddow,community_centre,1589.0,2.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap
 5610,Haddow,rec_centre,1589.0,2.0,1.0,2000,1.0,5000,1.0,1.0,1084,no_gap
@@ -1278,7 +1278,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5610,Haddow,playground|city,1589.0,2.0,0.4191,400,0.9918,800,0.0,0.4197,427,gap
 5610,Haddow,playground|private,1589.0,2.0,0.4191,400,0.9918,800,0.0,0.4197,427,gap
 5610,Haddow,park|city,1589.0,2.0,0.9591,400,1.0,800,1.0,0.959,190,no_gap
-5610,Haddow,park|private,1589.0,2.0,1.0,400,1.0,800,1.0,1.0,141,no_gap
+5610,Haddow,park|private,1589.0,2.0,1.0,400,1.0,800,1.0,1.0,145,no_gap
 3220,Hagmann Estate Industrial,playground,4.0,0.0,0.5,400,1.0,800,,0.5,394,too_few_homes
 3220,Hagmann Estate Industrial,park,4.0,0.0,1.0,400,1.0,800,,1.0,280,too_few_homes
 3220,Hagmann Estate Industrial,transit_stop,4.0,0.0,0.75,400,1.0,800,,0.75,358,too_few_homes
@@ -1300,7 +1300,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 2320,Hairsine,park|city,929.0,0.0,1.0,400,1.0,800,,1.0,99,no_gap
 2320,Hairsine,park|private,929.0,0.0,1.0,400,1.0,800,,1.0,99,no_gap
 4473,Hawks Ridge,playground,597.0,261.0,0.0,400,0.1374,800,0.0,0.0,>800,gap_check
-4473,Hawks Ridge,park,597.0,261.0,0.9983,400,1.0,800,1.0,0.997,55,no_gap
+4473,Hawks Ridge,park,597.0,261.0,0.9983,400,1.0,800,1.0,0.997,54,no_gap
 4473,Hawks Ridge,transit_stop,597.0,261.0,0.9983,400,0.9983,800,1.0,0.997,148,no_gap
 4473,Hawks Ridge,community_centre,597.0,261.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap_check
 4473,Hawks Ridge,rec_centre,597.0,261.0,0.0,2000,0.0,5000,0.0,0.0,>5000,gap_check
@@ -1308,7 +1308,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 4473,Hawks Ridge,playground|city,597.0,261.0,0.0,400,0.1374,800,0.0,0.0,>800,gap_check
 4473,Hawks Ridge,playground|private,597.0,261.0,0.0,400,0.1374,800,0.0,0.0,>800,gap_check
 4473,Hawks Ridge,park|city,597.0,261.0,0.9983,400,1.0,800,1.0,0.997,88,no_gap
-4473,Hawks Ridge,park|private,597.0,261.0,0.9983,400,1.0,800,1.0,0.997,55,no_gap
+4473,Hawks Ridge,park|private,597.0,261.0,0.9983,400,1.0,800,1.0,0.997,54,no_gap
 5465,Hays Ridge Area,playground,416.0,194.0,0.8365,400,0.9952,800,0.8866,0.7928,228,no_gap
 5465,Hays Ridge Area,park,416.0,194.0,0.9976,400,1.0,800,1.0,0.9955,112,no_gap
 5465,Hays Ridge Area,transit_stop,416.0,194.0,0.9736,400,1.0,800,0.9639,0.982,183,no_gap
@@ -1319,14 +1319,14 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5465,Hays Ridge Area,playground|private,416.0,194.0,0.8365,400,0.9952,800,0.8866,0.7928,228,no_gap
 5465,Hays Ridge Area,park|city,416.0,194.0,0.9976,400,1.0,800,1.0,0.9955,112,no_gap
 5465,Hays Ridge Area,park|private,416.0,194.0,0.9976,400,1.0,800,1.0,0.9955,112,no_gap
-6290,Hazeldean,playground,1272.0,74.0,0.592,400,1.0,800,0.4189,0.6027,391,no_gap
+6290,Hazeldean,playground,1272.0,74.0,0.6855,400,1.0,800,0.5,0.697,353,no_gap
 6290,Hazeldean,park,1272.0,74.0,0.9851,400,1.0,800,1.0,0.9841,129,no_gap
 6290,Hazeldean,transit_stop,1272.0,74.0,0.9536,400,1.0,800,0.9595,0.9533,183,no_gap
 6290,Hazeldean,community_centre,1272.0,74.0,1.0,800,1.0,1600,1.0,1.0,434,no_gap
 6290,Hazeldean,rec_centre,1272.0,74.0,0.0071,2000,1.0,5000,0.0135,0.0067,2660,gap
 6290,Hazeldean,library,1272.0,74.0,0.3223,2000,1.0,5000,0.4595,0.3139,2097,gap
 6290,Hazeldean,playground|city,1272.0,74.0,0.592,400,1.0,800,0.4189,0.6027,391,no_gap
-6290,Hazeldean,playground|private,1272.0,74.0,0.592,400,1.0,800,0.4189,0.6027,391,no_gap
+6290,Hazeldean,playground|private,1272.0,74.0,0.6855,400,1.0,800,0.5,0.697,353,no_gap
 6290,Hazeldean,park|city,1272.0,74.0,0.9851,400,1.0,800,1.0,0.9841,129,no_gap
 6290,Hazeldean,park|private,1272.0,74.0,0.9851,400,1.0,800,1.0,0.9841,129,no_gap
 5230,Henderson Estates,playground,622.0,0.0,0.59,400,0.9952,800,,0.59,365,no_gap
@@ -1569,14 +1569,14 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5574,Keswick,playground|private,3978.0,2408.0,0.3507,400,0.8019,800,0.3704,0.3204,479,gap_check
 5574,Keswick,park|city,3978.0,2408.0,0.9407,400,1.0,800,0.9028,0.9987,170,no_gap
 5574,Keswick,park|private,3978.0,2408.0,0.9449,400,1.0,800,0.9099,0.9987,153,no_gap
-2400,Kildare,playground,1127.0,0.0,0.3842,400,1.0,800,,0.3842,495,gap
+2400,Kildare,playground,1127.0,0.0,0.3807,400,1.0,800,,0.3807,496,gap
 2400,Kildare,park,1127.0,0.0,0.7036,400,1.0,800,,0.7036,288,no_gap
 2400,Kildare,transit_stop,1127.0,0.0,1.0,400,1.0,800,,1.0,165,no_gap
 2400,Kildare,community_centre,1127.0,0.0,1.0,800,1.0,1600,,1.0,497,no_gap
 2400,Kildare,rec_centre,1127.0,0.0,1.0,2000,1.0,5000,,1.0,1157,no_gap
 2400,Kildare,library,1127.0,0.0,1.0,2000,1.0,5000,,1.0,942,no_gap
 2400,Kildare,playground|city,1127.0,0.0,0.3558,400,1.0,800,,0.3558,503,gap
-2400,Kildare,playground|private,1127.0,0.0,0.3842,400,1.0,800,,0.3842,495,gap
+2400,Kildare,playground|private,1127.0,0.0,0.3807,400,1.0,800,,0.3807,496,gap
 2400,Kildare,park|city,1127.0,0.0,0.6974,400,1.0,800,,0.6974,289,no_gap
 2400,Kildare,park|private,1127.0,0.0,0.7036,400,1.0,800,,0.7036,288,no_gap
 2410,Kilkenny,playground,2026.0,0.0,0.7354,400,1.0,800,,0.7354,331,no_gap
@@ -1700,7 +1700,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5260,Lansdowne,park|city,459.0,13.0,1.0,400,1.0,800,1.0,1.0,97,no_gap
 5260,Lansdowne,park|private,459.0,13.0,1.0,400,1.0,800,1.0,1.0,97,no_gap
 6390,Larkspur,playground,1975.0,45.0,0.6876,400,1.0,800,1.0,0.6803,362,no_gap
-6390,Larkspur,park,1975.0,45.0,0.9327,400,1.0,800,1.0,0.9311,216,no_gap
+6390,Larkspur,park,1975.0,45.0,0.9327,400,1.0,800,1.0,0.9311,217,no_gap
 6390,Larkspur,transit_stop,1975.0,45.0,0.9048,400,1.0,800,1.0,0.9026,235,no_gap
 6390,Larkspur,community_centre,1975.0,45.0,0.0142,800,0.5706,1600,0.0,0.0145,1440,gap
 6390,Larkspur,rec_centre,1975.0,45.0,0.0,2000,1.0,5000,0.0,0.0,2567,gap
@@ -1708,7 +1708,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 6390,Larkspur,playground|city,1975.0,45.0,0.6876,400,1.0,800,1.0,0.6803,362,no_gap
 6390,Larkspur,playground|private,1975.0,45.0,0.6876,400,1.0,800,1.0,0.6803,362,no_gap
 6390,Larkspur,park|city,1975.0,45.0,0.9291,400,1.0,800,1.0,0.9275,219,no_gap
-6390,Larkspur,park|private,1975.0,45.0,0.9327,400,1.0,800,1.0,0.9311,216,no_gap
+6390,Larkspur,park|private,1975.0,45.0,0.9327,400,1.0,800,1.0,0.9311,217,no_gap
 3260,Lauderdale,playground,970.0,47.0,0.5948,400,1.0,800,0.1277,0.6186,335,no_gap
 3260,Lauderdale,park,970.0,47.0,0.9835,400,1.0,800,1.0,0.9827,100,no_gap
 3260,Lauderdale,transit_stop,970.0,47.0,1.0,400,1.0,800,1.0,1.0,144,no_gap
@@ -1750,7 +1750,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 6400,Lee Ridge,park|city,950.0,5.0,0.8789,400,1.0,800,1.0,0.8783,247,no_gap
 6400,Lee Ridge,park|private,950.0,5.0,0.8789,400,1.0,800,1.0,0.8783,247,no_gap
 5630,Leger,playground,864.0,0.0,0.4653,400,1.0,800,,0.4653,427,gap
-5630,Leger,park,864.0,0.0,0.9734,400,1.0,800,,0.9734,177,no_gap
+5630,Leger,park,864.0,0.0,0.9722,400,1.0,800,,0.9722,177,no_gap
 5630,Leger,transit_stop,864.0,0.0,1.0,400,1.0,800,,1.0,111,no_gap
 5630,Leger,community_centre,864.0,0.0,0.2743,800,1.0,1600,,0.2743,953,gap
 5630,Leger,rec_centre,864.0,0.0,1.0,2000,1.0,5000,,1.0,681,no_gap
@@ -1758,7 +1758,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5630,Leger,playground|city,864.0,0.0,0.4653,400,1.0,800,,0.4653,427,gap
 5630,Leger,playground|private,864.0,0.0,0.4653,400,1.0,800,,0.4653,427,gap
 5630,Leger,park|city,864.0,0.0,0.7361,400,1.0,800,,0.7361,269,no_gap
-5630,Leger,park|private,864.0,0.0,0.9734,400,1.0,800,,0.9734,177,no_gap
+5630,Leger,park|private,864.0,0.0,0.9722,400,1.0,800,,0.9722,177,no_gap
 5270,Lendrum Place,playground,793.0,107.0,0.971,400,1.0,800,1.0,0.9665,250,no_gap
 5270,Lendrum Place,park,793.0,107.0,1.0,400,1.0,800,1.0,1.0,154,no_gap
 5270,Lendrum Place,transit_stop,793.0,107.0,1.0,400,1.0,800,1.0,1.0,155,no_gap
@@ -1880,7 +1880,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 6420,Maple Ridge Industrial,park|city,5.0,0.0,1.0,400,1.0,800,,1.0,234,too_few_homes
 6420,Maple Ridge Industrial,park|private,5.0,0.0,1.0,400,1.0,800,,1.0,234,too_few_homes
 2671,Marquis,playground,601.0,568.0,0.5724,400,0.9634,800,0.6021,0.0606,303,no_gap
-2671,Marquis,park,601.0,568.0,0.9251,400,0.9767,800,0.9701,0.1515,160,no_gap
+2671,Marquis,park,601.0,568.0,0.9185,400,0.9767,800,0.963,0.1515,165,no_gap
 2671,Marquis,transit_stop,601.0,568.0,0.0,400,0.015,800,0.0,0.0,>800,gap_check
 2671,Marquis,community_centre,601.0,568.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap_check
 2671,Marquis,rec_centre,601.0,568.0,0.0,2000,0.0,5000,0.0,0.0,>5000,gap_check
@@ -1888,7 +1888,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 2671,Marquis,playground|city,601.0,568.0,0.5691,400,0.9451,800,0.6021,0.0,307,no_gap
 2671,Marquis,playground|private,601.0,568.0,0.5724,400,0.9634,800,0.6021,0.0606,303,no_gap
 2671,Marquis,park|city,601.0,568.0,0.9185,400,0.9767,800,0.963,0.1515,165,no_gap
-2671,Marquis,park|private,601.0,568.0,0.9251,400,0.9767,800,0.9701,0.1515,160,no_gap
+2671,Marquis,park|private,601.0,568.0,0.9185,400,0.9767,800,0.963,0.1515,165,no_gap
 2500,Matt Berry,playground,1302.0,5.0,0.2995,400,0.9846,800,0.0,0.3007,492,gap
 2500,Matt Berry,park,1302.0,5.0,0.7542,400,1.0,800,0.8,0.754,227,no_gap
 2500,Matt Berry,transit_stop,1302.0,5.0,1.0,400,1.0,800,1.0,1.0,87,no_gap
@@ -2150,7 +2150,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 2580,Northmount,park|city,1121.0,0.0,0.8938,400,1.0,800,,0.8938,182,no_gap
 2580,Northmount,park|private,1121.0,0.0,1.0,400,1.0,800,,1.0,143,no_gap
 5300,Ogilvie Ridge,playground,361.0,0.0,0.7673,400,1.0,800,,0.7673,306,no_gap
-5300,Ogilvie Ridge,park,361.0,0.0,1.0,400,1.0,800,,1.0,64,no_gap
+5300,Ogilvie Ridge,park,361.0,0.0,1.0,400,1.0,800,,1.0,66,no_gap
 5300,Ogilvie Ridge,transit_stop,361.0,0.0,1.0,400,1.0,800,,1.0,126,no_gap
 5300,Ogilvie Ridge,community_centre,361.0,0.0,0.892,800,1.0,1600,,0.892,350,no_gap
 5300,Ogilvie Ridge,rec_centre,361.0,0.0,1.0,2000,1.0,5000,,1.0,1230,no_gap
@@ -2158,7 +2158,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5300,Ogilvie Ridge,playground|city,361.0,0.0,0.7673,400,1.0,800,,0.7673,306,no_gap
 5300,Ogilvie Ridge,playground|private,361.0,0.0,0.7673,400,1.0,800,,0.7673,306,no_gap
 5300,Ogilvie Ridge,park|city,361.0,0.0,1.0,400,1.0,800,,1.0,87,no_gap
-5300,Ogilvie Ridge,park|private,361.0,0.0,1.0,400,1.0,800,,1.0,64,no_gap
+5300,Ogilvie Ridge,park|private,361.0,0.0,1.0,400,1.0,800,,1.0,66,no_gap
 4360,Oleskiw,playground,1068.0,1.0,0.323,400,0.9054,800,0.0,0.3233,495,gap
 4360,Oleskiw,park,1068.0,1.0,0.867,400,1.0,800,1.0,0.8669,176,no_gap
 4360,Oleskiw,transit_stop,1068.0,1.0,0.8202,400,1.0,800,0.0,0.821,196,no_gap
@@ -2340,7 +2340,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 1170,Prince Rupert,park|city,540.0,2.0,1.0,400,1.0,800,1.0,1.0,83,no_gap
 1170,Prince Rupert,park|private,540.0,2.0,1.0,400,1.0,800,1.0,1.0,76,no_gap
 2692,Quarry Ridge,playground,340.0,146.0,0.0,400,0.0,800,0.0,0.0,>800,gap_check
-2692,Quarry Ridge,park,340.0,146.0,0.9118,400,1.0,800,0.7945,1.0,116,no_gap
+2692,Quarry Ridge,park,340.0,146.0,0.9118,400,1.0,800,0.7945,1.0,115,no_gap
 2692,Quarry Ridge,transit_stop,340.0,146.0,0.0,400,0.0,800,0.0,0.0,>800,gap_check
 2692,Quarry Ridge,community_centre,340.0,146.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap_check
 2692,Quarry Ridge,rec_centre,340.0,146.0,0.0,2000,0.5088,5000,0.0,0.0,4987,gap_check
@@ -2348,7 +2348,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 2692,Quarry Ridge,playground|city,340.0,146.0,0.0,400,0.0,800,0.0,0.0,>800,gap_check
 2692,Quarry Ridge,playground|private,340.0,146.0,0.0,400,0.0,800,0.0,0.0,>800,gap_check
 2692,Quarry Ridge,park|city,340.0,146.0,0.8824,400,1.0,800,0.7671,0.9691,189,no_gap
-2692,Quarry Ridge,park|private,340.0,146.0,0.9118,400,1.0,800,0.7945,1.0,116,no_gap
+2692,Quarry Ridge,park|private,340.0,146.0,0.9118,400,1.0,800,0.7945,1.0,115,no_gap
 5330,Queen Alexandra,playground,2251.0,72.0,0.8876,400,1.0,800,0.9028,0.8871,218,no_gap
 5330,Queen Alexandra,park,2251.0,72.0,1.0,400,1.0,800,1.0,1.0,126,no_gap
 5330,Queen Alexandra,transit_stop,2251.0,72.0,1.0,400,1.0,800,1.0,1.0,157,no_gap
@@ -2459,14 +2459,14 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 4430,Rio Terrace,playground|private,511.0,19.0,0.6869,400,1.0,800,0.6842,0.687,318,no_gap
 4430,Rio Terrace,park|city,511.0,19.0,1.0,400,1.0,800,1.0,1.0,88,no_gap
 4430,Rio Terrace,park|private,511.0,19.0,1.0,400,1.0,800,1.0,1.0,88,no_gap
-6610,Ritchie,playground,2077.0,76.0,0.6249,400,1.0,800,0.8026,0.6182,297,no_gap
+6610,Ritchie,playground,2077.0,76.0,0.6322,400,1.0,800,0.8026,0.6257,296,no_gap
 6610,Ritchie,park,2077.0,76.0,1.0,400,1.0,800,1.0,1.0,126,no_gap
 6610,Ritchie,transit_stop,2077.0,76.0,0.9562,400,1.0,800,0.9211,0.9575,122,no_gap
 6610,Ritchie,community_centre,2077.0,76.0,0.9976,800,1.0,1600,0.9737,0.9985,455,no_gap
 6610,Ritchie,rec_centre,2077.0,76.0,0.6827,2000,1.0,5000,0.3947,0.6937,1900,no_gap
 6610,Ritchie,library,2077.0,76.0,1.0,2000,1.0,5000,1.0,1.0,1347,no_gap
 6610,Ritchie,playground|city,2077.0,76.0,0.4584,400,1.0,800,0.7763,0.4463,401,gap
-6610,Ritchie,playground|private,2077.0,76.0,0.6249,400,1.0,800,0.8026,0.6182,297,no_gap
+6610,Ritchie,playground|private,2077.0,76.0,0.6322,400,1.0,800,0.8026,0.6257,296,no_gap
 6610,Ritchie,park|city,2077.0,76.0,0.9995,400,1.0,800,1.0,0.9995,131,no_gap
 6610,Ritchie,park|private,2077.0,76.0,1.0,400,1.0,800,1.0,1.0,126,no_gap
 5401,River Valley Fort Edmonton,playground,6.0,0.0,0.0,400,1.0,800,,0.0,688,too_few_homes
@@ -2530,7 +2530,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5405,River Valley Windermere,park|city,1.0,0.0,1.0,400,1.0,800,,1.0,172,too_few_homes
 5405,River Valley Windermere,park|private,1.0,0.0,1.0,400,1.0,800,,1.0,172,too_few_homes
 4469,River's Edge,playground,548.0,531.0,0.0,400,0.719,800,0.0,0.0,623,gap_check
-4469,River's Edge,park,548.0,531.0,1.0,400,1.0,800,1.0,1.0,129,no_gap
+4469,River's Edge,park,548.0,531.0,0.0675,400,1.0,800,0.0377,1.0,553,gap_check
 4469,River's Edge,transit_stop,548.0,531.0,0.0894,400,0.4909,800,0.0923,0.0,>800,gap_check
 4469,River's Edge,community_centre,548.0,531.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap_check
 4469,River's Edge,rec_centre,548.0,531.0,0.0,2000,0.8029,5000,0.0,0.0,4615,gap_check
@@ -2538,7 +2538,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 4469,River's Edge,playground|city,548.0,531.0,0.0,400,0.708,800,0.0,0.0,667,gap_check
 4469,River's Edge,playground|private,548.0,531.0,0.0,400,0.719,800,0.0,0.0,623,gap_check
 4469,River's Edge,park|city,548.0,531.0,0.0675,400,1.0,800,0.0377,1.0,553,gap_check
-4469,River's Edge,park|private,548.0,531.0,1.0,400,1.0,800,1.0,1.0,129,no_gap
+4469,River's Edge,park|private,548.0,531.0,0.0675,400,1.0,800,0.0377,1.0,553,gap_check
 1210,Riverdale,playground,859.0,19.0,0.9278,400,1.0,800,0.6842,0.9333,238,no_gap
 1210,Riverdale,park,859.0,19.0,1.0,400,1.0,800,1.0,1.0,61,no_gap
 1210,Riverdale,transit_stop,859.0,19.0,0.9441,400,1.0,800,0.7895,0.9476,231,no_gap
@@ -2790,7 +2790,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 4486,Stewart Greens,park|city,452.0,61.0,0.9757,400,1.0,800,0.9016,0.9872,180,no_gap
 4486,Stewart Greens,park|private,452.0,61.0,0.9757,400,1.0,800,0.9016,0.9872,180,no_gap
 4468,Stillwater,playground,1136.0,769.0,0.3363,400,0.9181,800,0.2679,0.4796,500,gap_check
-4468,Stillwater,park,1136.0,769.0,0.8873,400,1.0,800,0.8349,0.9973,246,no_gap
+4468,Stillwater,park,1136.0,769.0,0.8873,400,1.0,800,0.8349,0.9973,244,no_gap
 4468,Stillwater,transit_stop,1136.0,769.0,0.9129,400,1.0,800,0.8726,0.9973,168,no_gap
 4468,Stillwater,community_centre,1136.0,769.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap_check
 4468,Stillwater,rec_centre,1136.0,769.0,0.0,2000,0.0,5000,0.0,0.0,>5000,gap_check
@@ -2798,7 +2798,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 4468,Stillwater,playground|city,1136.0,769.0,0.1576,400,0.5748,800,0.2328,0.0,747,gap_check
 4468,Stillwater,playground|private,1136.0,769.0,0.3363,400,0.9181,800,0.2679,0.4796,500,gap_check
 4468,Stillwater,park|city,1136.0,769.0,0.8442,400,1.0,800,0.7711,0.9973,259,no_gap
-4468,Stillwater,park|private,1136.0,769.0,0.8873,400,1.0,800,0.8349,0.9973,246,no_gap
+4468,Stillwater,park|private,1136.0,769.0,0.8873,400,1.0,800,0.8349,0.9973,244,no_gap
 5480,Strathcona,playground,4351.0,165.0,0.7927,400,1.0,800,0.9394,0.7869,275,no_gap
 5480,Strathcona,park,4351.0,165.0,1.0,400,1.0,800,1.0,1.0,67,no_gap
 5480,Strathcona,transit_stop,4351.0,165.0,0.9924,400,1.0,800,0.9879,0.9926,159,no_gap
@@ -2840,7 +2840,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 6710,Strathearn,park|city,1037.0,71.0,1.0,400,1.0,800,1.0,1.0,119,no_gap
 6710,Strathearn,park|private,1037.0,71.0,1.0,400,1.0,800,1.0,1.0,119,no_gap
 4730,Suder Greens,playground,1128.0,0.0,0.555,400,1.0,800,,0.555,347,no_gap
-4730,Suder Greens,park,1128.0,0.0,0.9309,400,1.0,800,,0.9309,192,no_gap
+4730,Suder Greens,park,1128.0,0.0,0.9317,400,1.0,800,,0.9317,192,no_gap
 4730,Suder Greens,transit_stop,1128.0,0.0,0.9902,400,1.0,800,,0.9902,170,no_gap
 4730,Suder Greens,community_centre,1128.0,0.0,0.2793,800,1.0,1600,,0.2793,930,gap
 4730,Suder Greens,rec_centre,1128.0,0.0,0.0,2000,0.281,5000,,0.0,>5000,gap
@@ -2848,7 +2848,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 4730,Suder Greens,playground|city,1128.0,0.0,0.555,400,1.0,800,,0.555,347,no_gap
 4730,Suder Greens,playground|private,1128.0,0.0,0.555,400,1.0,800,,0.555,347,no_gap
 4730,Suder Greens,park|city,1128.0,0.0,0.9246,400,1.0,800,,0.9246,192,no_gap
-4730,Suder Greens,park|private,1128.0,0.0,0.9309,400,1.0,800,,0.9309,192,no_gap
+4730,Suder Greens,park|private,1128.0,0.0,0.9317,400,1.0,800,,0.9317,192,no_gap
 4520,Summerlea,playground,806.0,0.0,0.3883,400,1.0,800,,0.3883,433,gap
 4520,Summerlea,park,806.0,0.0,1.0,400,1.0,800,,1.0,79,no_gap
 4520,Summerlea,transit_stop,806.0,0.0,1.0,400,1.0,800,,1.0,155,no_gap
@@ -2920,7 +2920,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 6730,Terrace Heights,park|city,911.0,23.0,1.0,400,1.0,800,1.0,1.0,116,no_gap
 6730,Terrace Heights,park|private,911.0,23.0,1.0,400,1.0,800,1.0,1.0,116,no_gap
 5640,Terwillegar Towne,playground,2387.0,1.0,0.5274,400,1.0,800,0.0,0.5277,379,no_gap
-5640,Terwillegar Towne,park,2387.0,1.0,1.0,400,1.0,800,1.0,1.0,82,no_gap
+5640,Terwillegar Towne,park,2387.0,1.0,1.0,400,1.0,800,1.0,1.0,84,no_gap
 5640,Terwillegar Towne,transit_stop,2387.0,1.0,0.9874,400,1.0,800,1.0,0.9874,145,no_gap
 5640,Terwillegar Towne,community_centre,2387.0,1.0,0.0,800,0.1734,1600,0.0,0.0,>1600,gap
 5640,Terwillegar Towne,rec_centre,2387.0,1.0,1.0,2000,1.0,5000,1.0,1.0,1198,no_gap
@@ -2928,7 +2928,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5640,Terwillegar Towne,playground|city,2387.0,1.0,0.5274,400,1.0,800,0.0,0.5277,379,no_gap
 5640,Terwillegar Towne,playground|private,2387.0,1.0,0.5274,400,1.0,800,0.0,0.5277,379,no_gap
 5640,Terwillegar Towne,park|city,2387.0,1.0,1.0,400,1.0,800,1.0,1.0,107,no_gap
-5640,Terwillegar Towne,park|private,2387.0,1.0,1.0,400,1.0,800,1.0,1.0,82,no_gap
+5640,Terwillegar Towne,park|private,2387.0,1.0,1.0,400,1.0,800,1.0,1.0,84,no_gap
 4461,The Hamptons,playground,4621.0,115.0,0.3257,400,0.9615,800,0.4609,0.3222,460,gap
 4461,The Hamptons,park,4621.0,115.0,0.9671,400,1.0,800,1.0,0.9663,163,no_gap
 4461,The Hamptons,transit_stop,4621.0,115.0,1.0,400,1.0,800,1.0,1.0,126,no_gap
@@ -2950,7 +2950,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 6216,The Orchards At Ellerslie,park|city,4091.0,1962.0,0.9902,400,0.9998,800,0.9801,0.9995,157,no_gap
 6216,The Orchards At Ellerslie,park|private,4091.0,1962.0,0.9998,400,0.9998,800,1.0,0.9995,116,no_gap
 4464,The Uplands,playground,1775.0,1424.0,0.6958,400,0.9949,800,0.7093,0.641,286,no_gap
-4464,The Uplands,park,1775.0,1424.0,0.9003,400,1.0,800,0.8757,1.0,140,no_gap
+4464,The Uplands,park,1775.0,1424.0,0.8975,400,1.0,800,0.8722,1.0,139,no_gap
 4464,The Uplands,transit_stop,1775.0,1424.0,0.5352,400,0.8839,800,0.4761,0.7749,405,no_gap
 4464,The Uplands,community_centre,1775.0,1424.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap_check
 4464,The Uplands,rec_centre,1775.0,1424.0,0.0,2000,0.2569,5000,0.0,0.0,>5000,gap_check
@@ -2958,7 +2958,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 4464,The Uplands,playground|city,1775.0,1424.0,0.6958,400,0.9949,800,0.7093,0.641,286,no_gap
 4464,The Uplands,playground|private,1775.0,1424.0,0.6958,400,0.9949,800,0.7093,0.641,286,no_gap
 4464,The Uplands,park|city,1775.0,1424.0,0.8975,400,1.0,800,0.8722,1.0,157,no_gap
-4464,The Uplands,park|private,1775.0,1424.0,0.9003,400,1.0,800,0.8757,1.0,140,no_gap
+4464,The Uplands,park|private,1775.0,1424.0,0.8975,400,1.0,800,0.8722,1.0,139,no_gap
 4560,Thorncliff,playground,1132.0,0.0,0.7438,400,1.0,800,,0.7438,285,no_gap
 4560,Thorncliff,park,1132.0,0.0,1.0,400,1.0,800,,1.0,144,no_gap
 4560,Thorncliff,transit_stop,1132.0,0.0,0.985,400,1.0,800,,0.985,129,no_gap
@@ -2980,7 +2980,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 6750,Tipaskan,park|city,956.0,0.0,1.0,400,1.0,800,,1.0,146,no_gap
 6750,Tipaskan,park|private,956.0,0.0,1.0,400,1.0,800,,1.0,146,no_gap
 4471,Trumpeter Area,playground,1225.0,402.0,0.4865,400,0.9184,800,0.6095,0.4265,416,gap_check
-4471,Trumpeter Area,park,1225.0,402.0,1.0,400,1.0,800,1.0,1.0,105,no_gap
+4471,Trumpeter Area,park,1225.0,402.0,1.0,400,1.0,800,1.0,1.0,109,no_gap
 4471,Trumpeter Area,transit_stop,1225.0,402.0,0.9992,400,1.0,800,0.9975,1.0,193,no_gap
 4471,Trumpeter Area,community_centre,1225.0,402.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap_check
 4471,Trumpeter Area,rec_centre,1225.0,402.0,0.0,2000,0.0,5000,0.0,0.0,>5000,gap_check
@@ -2988,7 +2988,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 4471,Trumpeter Area,playground|city,1225.0,402.0,0.4865,400,0.9184,800,0.6095,0.4265,416,gap_check
 4471,Trumpeter Area,playground|private,1225.0,402.0,0.4865,400,0.9184,800,0.6095,0.4265,416,gap_check
 4471,Trumpeter Area,park|city,1225.0,402.0,1.0,400,1.0,800,1.0,1.0,143,no_gap
-4471,Trumpeter Area,park|private,1225.0,402.0,1.0,400,1.0,800,1.0,1.0,105,no_gap
+4471,Trumpeter Area,park|private,1225.0,402.0,1.0,400,1.0,800,1.0,1.0,109,no_gap
 6760,Tweddle Place,playground,1011.0,1.0,0.544,400,1.0,800,1.0,0.5436,409,no_gap
 6760,Tweddle Place,park,1011.0,1.0,0.8477,400,1.0,800,1.0,0.8475,228,no_gap
 6760,Tweddle Place,transit_stop,1011.0,1.0,0.9594,400,1.0,800,1.0,0.9594,145,no_gap
