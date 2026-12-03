@@ -1,14 +1,14 @@
 {
  "city": "calgary",
- "built_at": "2026-12-02T09:55:36Z",
+ "built_at": "2026-12-03T14:10:13Z",
  "overall": "warn",
  "checks": [
   {
    "source": "calgary.areas",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (1 days ago; expected within 400)",
-   "value": 1,
+   "detail": "last updated by the publisher 2026-12-01 (2 days ago; expected within 400)",
+   "value": 2,
    "threshold": 400
   },
   {
@@ -47,8 +47,8 @@
    "source": "calgary.wards",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (1 days ago; expected within 45)",
-   "value": 1,
+   "detail": "last updated by the publisher 2026-12-01 (2 days ago; expected within 45)",
+   "value": 2,
    "threshold": 45
   },
   {
@@ -71,8 +71,8 @@
    "source": "calgary.homes",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (1 days ago; expected within 400)",
-   "value": 1,
+   "detail": "last updated by the publisher 2026-12-01 (2 days ago; expected within 400)",
+   "value": 2,
    "threshold": 400
   },
   {
@@ -135,8 +135,8 @@
    "source": "calgary.amenity.playground",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (1 days ago; expected within 45)",
-   "value": 1,
+   "detail": "last updated by the publisher 2026-12-01 (2 days ago; expected within 45)",
+   "value": 2,
    "threshold": 45
   },
   {
@@ -175,8 +175,8 @@
    "source": "calgary.amenity.park",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-11-26 (6 days ago; expected within 45)",
-   "value": 6,
+   "detail": "last updated by the publisher 2026-11-26 (7 days ago; expected within 45)",
+   "value": 7,
    "threshold": 45
   },
   {
@@ -215,8 +215,8 @@
    "source": "calgary.amenity.transit_stop",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-09-30 (63 days ago; expected within 120)",
-   "value": 63,
+   "detail": "last updated by the publisher 2026-09-30 (64 days ago; expected within 120)",
+   "value": 64,
    "threshold": 120
   },
   {
@@ -255,8 +255,8 @@
    "source": "calgary.amenity.community_centre",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (1 days ago; expected within 45)",
-   "value": 1,
+   "detail": "last updated by the publisher 2026-12-01 (2 days ago; expected within 45)",
+   "value": 2,
    "threshold": 45
   },
   {
@@ -295,8 +295,8 @@
    "source": "calgary.amenity.rec_centre",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (1 days ago; expected within 45)",
-   "value": 1,
+   "detail": "last updated by the publisher 2026-12-01 (2 days ago; expected within 45)",
+   "value": 2,
    "threshold": 45
   },
   {
@@ -335,8 +335,8 @@
    "source": "calgary.amenity.library",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (1 days ago; expected within 45)",
-   "value": 1,
+   "detail": "last updated by the publisher 2026-12-01 (2 days ago; expected within 45)",
+   "value": 2,
    "threshold": 45
   },
   {
@@ -399,8 +399,8 @@
    "source": "calgary.people.city_actual",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (1 days ago; expected within 7)",
-   "value": 1,
+   "detail": "last updated by the publisher 2026-12-03 (0 days ago; expected within 7)",
+   "value": 0,
    "threshold": 7
   },
   {
@@ -415,8 +415,8 @@
    "source": "calgary.people.city_pace",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (1 days ago; expected within 7)",
-   "value": 1,
+   "detail": "last updated by the publisher 2026-12-03 (0 days ago; expected within 7)",
+   "value": 0,
    "threshold": 7
   },
   {
@@ -431,8 +431,8 @@
    "source": "calgary.people.model",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (1 days ago; expected within 7)",
-   "value": 1,
+   "detail": "last updated by the publisher 2026-12-03 (0 days ago; expected within 7)",
+   "value": 0,
    "threshold": 7
   },
   {
@@ -447,8 +447,8 @@
    "source": "calgary.people.census2021",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (1 days ago; expected within 7)",
-   "value": 1,
+   "detail": "last updated by the publisher 2026-12-03 (0 days ago; expected within 7)",
+   "value": 0,
    "threshold": 7
   }
  ]
