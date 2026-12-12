@@ -1240,7 +1240,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5220,Greenfield,park|city,1414.0,0.0,0.9979,400,1.0,800,,0.9979,177,no_gap
 5220,Greenfield,park|private,1414.0,0.0,0.9979,400,1.0,800,,0.9979,177,no_gap
 6280,Greenview,playground,1042.0,2.0,0.3608,400,1.0,800,0.5,0.3606,460,gap
-6280,Greenview,park,1042.0,2.0,1.0,400,1.0,800,1.0,1.0,110,no_gap
+6280,Greenview,park,1042.0,2.0,1.0,400,1.0,800,1.0,1.0,106,no_gap
 6280,Greenview,transit_stop,1042.0,2.0,1.0,400,1.0,800,1.0,1.0,126,no_gap
 6280,Greenview,community_centre,1042.0,2.0,1.0,800,1.0,1600,1.0,1.0,480,no_gap
 6280,Greenview,rec_centre,1042.0,2.0,0.0,2000,1.0,5000,0.0,0.0,2402,gap
@@ -1248,7 +1248,7 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 6280,Greenview,playground|city,1042.0,2.0,0.3417,400,1.0,800,0.5,0.3413,460,gap
 6280,Greenview,playground|private,1042.0,2.0,0.3608,400,1.0,800,0.5,0.3606,460,gap
 6280,Greenview,park|city,1042.0,2.0,1.0,400,1.0,800,1.0,1.0,110,no_gap
-6280,Greenview,park|private,1042.0,2.0,1.0,400,1.0,800,1.0,1.0,110,no_gap
+6280,Greenview,park|private,1042.0,2.0,1.0,400,1.0,800,1.0,1.0,106,no_gap
 3111,Griesbach,playground,3454.0,1268.0,0.4412,400,0.9884,800,0.0836,0.6487,371,gap_check
 3111,Griesbach,park,3454.0,1268.0,0.9236,400,1.0,800,0.7957,0.9977,94,no_gap
 3111,Griesbach,transit_stop,3454.0,1268.0,1.0,400,1.0,800,1.0,1.0,142,no_gap
