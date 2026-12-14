@@ -1689,14 +1689,14 @@ PAT,Patterson,playground|city,2086.0,17.0,0.5594,400,1.0,800,0.1176,0.5631,376,n
 PAT,Patterson,playground|private,2086.0,17.0,0.5594,400,1.0,800,0.1176,0.5631,376,no_gap
 PAT,Patterson,park|city,2086.0,17.0,1.0,400,1.0,800,1.0,1.0,60,no_gap
 PAT,Patterson,park|private,2086.0,17.0,1.0,400,1.0,800,1.0,1.0,60,no_gap
-PEN,Penbrooke Meadows,playground,2792.0,4.0,0.9473,400,1.0,800,1.0,0.9473,205,no_gap
+PEN,Penbrooke Meadows,playground,2792.0,4.0,0.9473,400,1.0,800,1.0,0.9473,196,no_gap
 PEN,Penbrooke Meadows,park,2792.0,4.0,1.0,400,1.0,800,1.0,1.0,89,no_gap
 PEN,Penbrooke Meadows,transit_stop,2792.0,4.0,0.9943,400,1.0,800,1.0,0.9943,158,no_gap
 PEN,Penbrooke Meadows,community_centre,2792.0,4.0,0.7894,800,1.0,1600,1.0,0.7891,608,no_gap
 PEN,Penbrooke Meadows,rec_centre,2792.0,4.0,0.9416,2000,1.0,5000,1.0,0.9415,1279,no_gap
 PEN,Penbrooke Meadows,library,2792.0,4.0,0.9567,2000,1.0,5000,1.0,0.9566,1210,no_gap
 PEN,Penbrooke Meadows,playground|city,2792.0,4.0,0.8367,400,1.0,800,0.0,0.8379,237,no_gap
-PEN,Penbrooke Meadows,playground|private,2792.0,4.0,0.9473,400,1.0,800,1.0,0.9473,205,no_gap
+PEN,Penbrooke Meadows,playground|private,2792.0,4.0,0.9473,400,1.0,800,1.0,0.9473,196,no_gap
 PEN,Penbrooke Meadows,park|city,2792.0,4.0,1.0,400,1.0,800,1.0,1.0,92,no_gap
 PEN,Penbrooke Meadows,park|private,2792.0,4.0,1.0,400,1.0,800,1.0,1.0,89,no_gap
 PCK,Pine Creek,playground,1756.0,1598.0,0.9413,400,1.0,800,0.9368,0.9934,183,no_gap
