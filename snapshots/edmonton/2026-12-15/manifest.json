@@ -1,0 +1,43 @@
+{
+ "city": "edmonton",
+ "built_at": "2026-12-15T09:25:40Z",
+ "version": "0.5.0",
+ "files": [
+  "access.json",
+  "access_by_area.csv",
+  "amenities/community_centre.geojson",
+  "amenities/library.geojson",
+  "amenities/park-city.geojson",
+  "amenities/park-private.geojson",
+  "amenities/park.geojson",
+  "amenities/playground-city.geojson",
+  "amenities/playground-private.geojson",
+  "amenities/playground.geojson",
+  "amenities/rec_centre.geojson",
+  "amenities/transit_stop.geojson",
+  "areas.geojson",
+  "osm_features.json",
+  "quality.json",
+  "sources.json",
+  "wards.geojson"
+ ],
+ "sha256": {
+  "access.json": "670bf916ddfccc4d4a34963930579cf01f12e3102ce921c42f85f74436612313",
+  "access_by_area.csv": "14d0716a0403c7839ce510a30dad7b72b9977695444f9bc108a3757f7e477b92",
+  "amenities/community_centre.geojson": "d37f5bbd5200807c74889060e05219a3e241943b8299507bc17a1ef26cb976ab",
+  "amenities/library.geojson": "d4221d17af168c06b1fd173544ba2349b34334ef7c18cc325880a04959ad02bd",
+  "amenities/park-city.geojson": "05777e18164631cc419fdaaa0fd1f466c419fda44d67bf8e01d3fcfd20ae8876",
+  "amenities/park-private.geojson": "8f697c2b8d509aa1711628568e34eca135502ba9f9a5d4144c1d0e0641882cde",
+  "amenities/park.geojson": "8f697c2b8d509aa1711628568e34eca135502ba9f9a5d4144c1d0e0641882cde",
+  "amenities/playground-city.geojson": "91038768a1d88b46b6a24923710a418a6d3f2cbc1888d3ed5494211a7988f663",
+  "amenities/playground-private.geojson": "ed665ca75a9623192ab87a029ac3075c161597bc54c26931096293d5c2281a35",
+  "amenities/playground.geojson": "5e6629d4ef2984a67f3d8bfa3c7bc1899620b3fee2dc31138cd415ddf7cbe4d8",
+  "amenities/rec_centre.geojson": "5a45a6c4f92fa8c3899b3816d1b7cb8599005a5f9c2804aae87954139637cf3b",
+  "amenities/transit_stop.geojson": "6b15537a9ce4b0878f290fd216bd45a4f9fa32f152a91eb4f951f5043a1d5886",
+  "areas.geojson": "48a47849b363cb5e9ba1e435e5090f2768704620d34ed7d475e3024fd3be73f5",
+  "osm_features.json": "6f0618fb539187b646df0d414f4a42ccf6c761395ac83468eb77ea8039e28489",
+  "quality.json": "b2d553fe0a229ab595587e5c8189a8b29cad3111df515af310ba3f40dcce10e4",
+  "sources.json": "9ceee783fc54a3660493e9e437a885bbefc61b58c098b4e589f2b3541c5ae9c0",
+  "wards.geojson": "c54d88ab04fd1a0e0d74579720a30ca535e755546234f9ce25a49e0062b46704"
+ }
+}
