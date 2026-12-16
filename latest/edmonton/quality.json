@@ -1,7 +1,7 @@
 {
  "city": "edmonton",
- "built_at": "2026-12-16T05:38:51Z",
- "overall": "fail",
+ "built_at": "2026-12-16T20:54:57Z",
+ "overall": "warn",
  "checks": [
   {
    "source": "edmonton.areas",
@@ -311,8 +311,8 @@
    "source": "edmonton.amenity.rec_centre",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-15 (1 days ago; expected within 45)",
-   "value": 1,
+   "detail": "last updated by the publisher 2026-12-16 (0 days ago; expected within 45)",
+   "value": 0,
    "threshold": 45
   },
   {
@@ -397,11 +397,11 @@
   },
   {
    "source": "edmonton.osm",
-   "check": "count_change",
-   "status": "fail",
-   "detail": "2,089 rows against 422 in the previous build (+395.0%)",
-   "value": 3.9502,
-   "threshold": 0.05
+   "check": "read",
+   "status": "warn",
+   "detail": "OpenStreetMap unreachable (OpenStreetMap could not be reached (Expecting value: line 1 column 1 (char 0))); the copy read 2026-12-16 is used",
+   "value": null,
+   "threshold": null
   },
   {
    "source": "edmonton.people.census2021",
