@@ -229,14 +229,14 @@ ALB,Albert Park/Radisson Heights,playground|city,2245.0,61.0,0.7924,400,1.0,800,
 ALB,Albert Park/Radisson Heights,playground|private,2245.0,61.0,0.9987,400,1.0,800,1.0,0.9986,196,no_gap
 ALB,Albert Park/Radisson Heights,park|city,2245.0,61.0,1.0,400,1.0,800,1.0,1.0,95,no_gap
 ALB,Albert Park/Radisson Heights,park|private,2245.0,61.0,1.0,400,1.0,800,1.0,1.0,95,no_gap
-ALP,Alpine Park,playground,1075.0,1064.0,0.8865,400,1.0,800,0.8863,1.0,211,no_gap
+ALP,Alpine Park,playground,1075.0,1064.0,0.9442,400,1.0,800,0.9436,1.0,210,no_gap
 ALP,Alpine Park,park,1075.0,1064.0,0.9972,400,1.0,800,0.9972,1.0,92,no_gap
 ALP,Alpine Park,transit_stop,1075.0,1064.0,0.5451,400,0.8847,800,0.5451,1.0,362,no_gap
 ALP,Alpine Park,community_centre,1075.0,1064.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap_check
 ALP,Alpine Park,rec_centre,1075.0,1064.0,0.0,2000,0.107,5000,0.0,0.0,>5000,gap_check
 ALP,Alpine Park,library,1075.0,1064.0,0.0,2000,0.0,5000,0.0,0.0,>5000,gap_check
-ALP,Alpine Park,playground|city,1075.0,1064.0,0.8865,400,1.0,800,0.8863,1.0,211,no_gap
-ALP,Alpine Park,playground|private,1075.0,1064.0,0.8865,400,1.0,800,0.8863,1.0,211,no_gap
+ALP,Alpine Park,playground|city,1075.0,1064.0,0.9442,400,1.0,800,0.9436,1.0,210,no_gap
+ALP,Alpine Park,playground|private,1075.0,1064.0,0.9442,400,1.0,800,0.9436,1.0,210,no_gap
 ALP,Alpine Park,park|city,1075.0,1064.0,0.9879,400,1.0,800,0.9887,1.0,108,no_gap
 ALP,Alpine Park,park|private,1075.0,1064.0,0.9972,400,1.0,800,0.9972,1.0,92,no_gap
 ALT,Altadore,playground,3342.0,271.0,0.9973,400,1.0,800,1.0,0.9969,244,no_gap
@@ -749,14 +749,14 @@ DRG,Deer Ridge,playground|city,1438.0,0.0,0.9451,400,1.0,800,,0.9451,218,no_gap
 DRG,Deer Ridge,playground|private,1438.0,0.0,0.9993,400,1.0,800,,0.9993,212,no_gap
 DRG,Deer Ridge,park|city,1438.0,0.0,1.0,400,1.0,800,,1.0,90,no_gap
 DRG,Deer Ridge,park|private,1438.0,0.0,1.0,400,1.0,800,,1.0,90,no_gap
-DRN,Deer Run,playground,2099.0,0.0,0.8337,400,1.0,800,,0.8337,253,no_gap
+DRN,Deer Run,playground,2099.0,0.0,0.9157,400,1.0,800,,0.9157,227,no_gap
 DRN,Deer Run,park,2099.0,0.0,1.0,400,1.0,800,,1.0,103,no_gap
 DRN,Deer Run,transit_stop,2099.0,0.0,0.9914,400,1.0,800,,0.9914,130,no_gap
 DRN,Deer Run,community_centre,2099.0,0.0,0.748,800,1.0,1600,,0.748,588,no_gap
 DRN,Deer Run,rec_centre,2099.0,0.0,0.0,2000,1.0,5000,,0.0,4236,gap
 DRN,Deer Run,library,2099.0,0.0,0.0,2000,1.0,5000,,0.0,4206,gap
 DRN,Deer Run,playground|city,2099.0,0.0,0.6284,400,0.9814,800,,0.6284,341,no_gap
-DRN,Deer Run,playground|private,2099.0,0.0,0.8337,400,1.0,800,,0.8337,253,no_gap
+DRN,Deer Run,playground|private,2099.0,0.0,0.9157,400,1.0,800,,0.9157,227,no_gap
 DRN,Deer Run,park|city,2099.0,0.0,1.0,400,1.0,800,,1.0,104,no_gap
 DRN,Deer Run,park|private,2099.0,0.0,1.0,400,1.0,800,,1.0,103,no_gap
 DIA,Diamond Cove,playground,271.0,0.0,0.6827,400,1.0,800,,0.6827,300,no_gap
@@ -799,14 +799,14 @@ DOV,Dover,playground|city,4339.0,36.0,0.8122,400,1.0,800,1.0,0.8106,273,no_gap
 DOV,Dover,playground|private,4339.0,36.0,0.9954,400,1.0,800,1.0,0.9954,183,no_gap
 DOV,Dover,park|city,4339.0,36.0,1.0,400,1.0,800,1.0,1.0,76,no_gap
 DOV,Dover,park|private,4339.0,36.0,1.0,400,1.0,800,1.0,1.0,75,no_gap
-DNC,Downtown Commercial Core,playground,6132.0,0.0,0.1955,400,0.9454,800,,0.2045,678,gap
+DNC,Downtown Commercial Core,playground,6132.0,0.0,0.2774,400,0.9454,800,,0.2441,678,gap
 DNC,Downtown Commercial Core,park,6132.0,0.0,1.0,400,1.0,800,,1.0,82,no_gap
 DNC,Downtown Commercial Core,transit_stop,6132.0,0.0,1.0,400,1.0,800,,1.0,53,no_gap
 DNC,Downtown Commercial Core,community_centre,6132.0,0.0,0.0316,800,1.0,1600,,0.0331,1195,gap
 DNC,Downtown Commercial Core,rec_centre,6132.0,0.0,0.721,2000,1.0,5000,,0.7081,2002,no_gap
 DNC,Downtown Commercial Core,library,6132.0,0.0,1.0,2000,1.0,5000,,1.0,1179,no_gap
 DNC,Downtown Commercial Core,playground|city,6132.0,0.0,0.1955,400,0.6086,800,,0.2045,>800,gap
-DNC,Downtown Commercial Core,playground|private,6132.0,0.0,0.2102,400,0.9454,800,,0.2199,678,gap
+DNC,Downtown Commercial Core,playground|private,6132.0,0.0,0.2921,400,0.9454,800,,0.2595,678,gap
 DNC,Downtown Commercial Core,park|city,6132.0,0.0,1.0,400,1.0,800,,1.0,145,no_gap
 DNC,Downtown Commercial Core,park|private,6132.0,0.0,1.0,400,1.0,800,,1.0,82,no_gap
 DNE,Downtown East Village,playground,3013.0,48.0,0.5363,400,1.0,800,1.0,0.5288,289,no_gap
@@ -839,14 +839,14 @@ EAG,Eagle Ridge,playground|city,108.0,4.0,1.0,400,1.0,800,1.0,1.0,189,no_gap
 EAG,Eagle Ridge,playground|private,108.0,4.0,1.0,400,1.0,800,1.0,1.0,189,no_gap
 EAG,Eagle Ridge,park|city,108.0,4.0,1.0,400,1.0,800,1.0,1.0,98,no_gap
 EAG,Eagle Ridge,park|private,108.0,4.0,1.0,400,1.0,800,1.0,1.0,98,no_gap
-EAU,Eau Claire,playground,1449.0,211.0,0.2298,400,1.0,800,0.0,0.269,466,gap
+EAU,Eau Claire,playground,1449.0,211.0,0.2836,400,1.0,800,0.0,0.332,466,gap
 EAU,Eau Claire,park,1449.0,211.0,1.0,400,1.0,800,1.0,1.0,48,no_gap
 EAU,Eau Claire,transit_stop,1449.0,211.0,1.0,400,1.0,800,1.0,1.0,175,no_gap
 EAU,Eau Claire,community_centre,1449.0,211.0,0.0,800,1.0,1600,0.0,0.0,1156,gap
 EAU,Eau Claire,rec_centre,1449.0,211.0,0.0,2000,1.0,5000,0.0,0.0,2166,gap
 EAU,Eau Claire,library,1449.0,211.0,1.0,2000,1.0,5000,1.0,1.0,1354,no_gap
 EAU,Eau Claire,playground|city,1449.0,211.0,0.2298,400,1.0,800,0.0,0.269,628,gap
-EAU,Eau Claire,playground|private,1449.0,211.0,0.2298,400,1.0,800,0.0,0.269,466,gap
+EAU,Eau Claire,playground|private,1449.0,211.0,0.2836,400,1.0,800,0.0,0.332,466,gap
 EAU,Eau Claire,park|city,1449.0,211.0,1.0,400,1.0,800,1.0,1.0,48,no_gap
 EAU,Eau Claire,park|private,1449.0,211.0,1.0,400,1.0,800,1.0,1.0,48,no_gap
 EDG,Edgemont,playground,5368.0,1.0,0.7839,400,1.0,800,1.0,0.7839,236,no_gap
@@ -929,14 +929,14 @@ FAI,Fairview,playground|city,1481.0,0.0,0.8677,400,1.0,800,,0.8677,264,no_gap
 FAI,Fairview,playground|private,1481.0,0.0,1.0,400,1.0,800,,1.0,209,no_gap
 FAI,Fairview,park|city,1481.0,0.0,1.0,400,1.0,800,,1.0,97,no_gap
 FAI,Fairview,park|private,1481.0,0.0,1.0,400,1.0,800,,1.0,92,no_gap
-FAL,Falconridge,playground,3113.0,3.0,0.9107,400,1.0,800,1.0,0.9106,238,no_gap
+FAL,Falconridge,playground,3113.0,3.0,0.9881,400,1.0,800,1.0,0.9881,214,no_gap
 FAL,Falconridge,park,3113.0,3.0,1.0,400,1.0,800,1.0,1.0,85,no_gap
 FAL,Falconridge,transit_stop,3113.0,3.0,1.0,400,1.0,800,1.0,1.0,142,no_gap
 FAL,Falconridge,community_centre,3113.0,3.0,0.7742,800,1.0,1600,1.0,0.774,643,no_gap
 FAL,Falconridge,rec_centre,3113.0,3.0,0.4735,2000,1.0,5000,0.6667,0.4733,2071,gap
 FAL,Falconridge,library,3113.0,3.0,0.4751,2000,1.0,5000,0.6667,0.4749,2068,gap
 FAL,Falconridge,playground|city,3113.0,3.0,0.6711,400,0.9984,800,1.0,0.6707,301,no_gap
-FAL,Falconridge,playground|private,3113.0,3.0,0.9107,400,1.0,800,1.0,0.9106,238,no_gap
+FAL,Falconridge,playground|private,3113.0,3.0,0.9881,400,1.0,800,1.0,0.9881,214,no_gap
 FAL,Falconridge,park|city,3113.0,3.0,1.0,400,1.0,800,1.0,1.0,85,no_gap
 FAL,Falconridge,park|private,3113.0,3.0,1.0,400,1.0,800,1.0,1.0,85,no_gap
 FHT,Forest Heights,playground,1952.0,0.0,0.9928,400,1.0,800,,0.9928,175,no_gap
@@ -1199,14 +1199,14 @@ HOU,Hounsfield Heights/Briar Hill,playground|city,1131.0,43.0,0.9142,400,1.0,800
 HOU,Hounsfield Heights/Briar Hill,playground|private,1131.0,43.0,0.9478,400,1.0,800,0.8837,0.9473,247,no_gap
 HOU,Hounsfield Heights/Briar Hill,park|city,1131.0,43.0,1.0,400,1.0,800,1.0,1.0,71,no_gap
 HOU,Hounsfield Heights/Briar Hill,park|private,1131.0,43.0,1.0,400,1.0,800,1.0,1.0,71,no_gap
-HUN,Huntington Hills,playground,4867.0,4.0,0.9897,400,1.0,800,1.0,0.9897,181,no_gap
+HUN,Huntington Hills,playground,4867.0,4.0,0.9955,400,1.0,800,1.0,0.9955,177,no_gap
 HUN,Huntington Hills,park,4867.0,4.0,1.0,400,1.0,800,1.0,1.0,73,no_gap
 HUN,Huntington Hills,transit_stop,4867.0,4.0,0.9807,400,1.0,800,1.0,0.9807,142,no_gap
 HUN,Huntington Hills,community_centre,4867.0,4.0,0.279,800,0.9616,1600,0.0,0.2793,1044,gap
 HUN,Huntington Hills,rec_centre,4867.0,4.0,0.9848,2000,1.0,5000,0.75,0.985,1047,no_gap
 HUN,Huntington Hills,library,4867.0,4.0,0.9675,2000,1.0,5000,0.75,0.9677,1127,no_gap
 HUN,Huntington Hills,playground|city,4867.0,4.0,0.8938,400,1.0,800,1.0,0.8937,233,no_gap
-HUN,Huntington Hills,playground|private,4867.0,4.0,0.9897,400,1.0,800,1.0,0.9897,181,no_gap
+HUN,Huntington Hills,playground|private,4867.0,4.0,0.9955,400,1.0,800,1.0,0.9955,177,no_gap
 HUN,Huntington Hills,park|city,4867.0,4.0,1.0,400,1.0,800,1.0,1.0,75,no_gap
 HUN,Huntington Hills,park|private,4867.0,4.0,1.0,400,1.0,800,1.0,1.0,73,no_gap
 HUX,Huxley,playground,201.0,130.0,0.6816,400,0.6915,800,0.5385,0.9846,313,no_gap
@@ -1449,14 +1449,14 @@ MCK,McKenzie Lake,playground|city,4619.0,0.0,0.8727,400,1.0,800,,0.8727,221,no_g
 MCK,McKenzie Lake,playground|private,4619.0,0.0,0.9338,400,1.0,800,,0.9338,202,no_gap
 MCK,McKenzie Lake,park|city,4619.0,0.0,0.9981,400,1.0,800,,0.9981,82,no_gap
 MCK,McKenzie Lake,park|private,4619.0,0.0,0.9996,400,1.0,800,,0.9996,78,no_gap
-MCT,McKenzie Towne,playground,7046.0,0.0,0.8997,400,1.0,800,,0.8997,201,no_gap
+MCT,McKenzie Towne,playground,7046.0,0.0,0.8997,400,1.0,800,,0.8997,199,no_gap
 MCT,McKenzie Towne,park,7046.0,0.0,1.0,400,1.0,800,,1.0,78,no_gap
 MCT,McKenzie Towne,transit_stop,7046.0,0.0,0.9821,400,1.0,800,,0.9821,164,no_gap
 MCT,McKenzie Towne,community_centre,7046.0,0.0,0.019,800,0.329,1600,,0.019,>1600,gap
 MCT,McKenzie Towne,rec_centre,7046.0,0.0,0.0,2000,0.9222,5000,,0.0,4278,gap
 MCT,McKenzie Towne,library,7046.0,0.0,0.0,2000,0.971,5000,,0.0,4172,gap
 MCT,McKenzie Towne,playground|city,7046.0,0.0,0.7817,400,1.0,800,,0.7817,240,no_gap
-MCT,McKenzie Towne,playground|private,7046.0,0.0,0.8997,400,1.0,800,,0.8997,201,no_gap
+MCT,McKenzie Towne,playground|private,7046.0,0.0,0.8997,400,1.0,800,,0.8997,199,no_gap
 MCT,McKenzie Towne,park|city,7046.0,0.0,1.0,400,1.0,800,,1.0,79,no_gap
 MCT,McKenzie Towne,park|private,7046.0,0.0,1.0,400,1.0,800,,1.0,78,no_gap
 MEA,Meadowlark Park,playground,281.0,5.0,0.8754,400,1.0,800,1.0,0.8732,262,no_gap
@@ -1549,14 +1549,14 @@ MOP,Mount Pleasant,playground|city,2889.0,247.0,0.549,400,1.0,800,0.8543,0.5191,
 MOP,Mount Pleasant,playground|private,2889.0,247.0,0.6611,400,1.0,800,0.9555,0.6347,308,no_gap
 MOP,Mount Pleasant,park|city,2889.0,247.0,1.0,400,1.0,800,1.0,1.0,125,no_gap
 MOP,Mount Pleasant,park|private,2889.0,247.0,1.0,400,1.0,800,1.0,1.0,125,no_gap
-NEB,New Brighton,playground,4303.0,0.0,0.9916,400,1.0,800,,0.9916,227,no_gap
+NEB,New Brighton,playground,4303.0,0.0,0.9916,400,1.0,800,,0.9916,223,no_gap
 NEB,New Brighton,park,4303.0,0.0,1.0,400,1.0,800,,1.0,119,no_gap
 NEB,New Brighton,transit_stop,4303.0,0.0,0.9951,400,1.0,800,,0.9951,135,no_gap
 NEB,New Brighton,community_centre,4303.0,0.0,0.2884,800,0.7595,1600,,0.2884,1256,gap
 NEB,New Brighton,rec_centre,4303.0,0.0,0.0,2000,0.792,5000,,0.0,4573,gap
 NEB,New Brighton,library,4303.0,0.0,0.0,2000,0.9091,5000,,0.0,4402,gap
 NEB,New Brighton,playground|city,4303.0,0.0,0.9603,400,1.0,800,,0.9603,237,no_gap
-NEB,New Brighton,playground|private,4303.0,0.0,0.9916,400,1.0,800,,0.9916,227,no_gap
+NEB,New Brighton,playground|private,4303.0,0.0,0.9916,400,1.0,800,,0.9916,223,no_gap
 NEB,New Brighton,park|city,4303.0,0.0,1.0,400,1.0,800,,1.0,119,no_gap
 NEB,New Brighton,park|private,4303.0,0.0,1.0,400,1.0,800,,1.0,119,no_gap
 NOL,Nolan Hill,playground,3015.0,237.0,0.743,400,1.0,800,0.0127,0.8053,217,no_gap
@@ -1919,14 +1919,14 @@ ROY,Royal Oak,playground|city,4171.0,76.0,0.7694,400,0.9875,800,0.9342,0.7663,27
 ROY,Royal Oak,playground|private,4171.0,76.0,0.9791,400,1.0,800,1.0,0.9788,210,no_gap
 ROY,Royal Oak,park|city,4171.0,76.0,1.0,400,1.0,800,1.0,1.0,77,no_gap
 ROY,Royal Oak,park|private,4171.0,76.0,1.0,400,1.0,800,1.0,1.0,74,no_gap
-RUN,Rundle,playground,3333.0,135.0,0.97,400,1.0,800,1.0,0.9687,177,no_gap
+RUN,Rundle,playground,3333.0,135.0,0.9985,400,1.0,800,1.0,0.9984,172,no_gap
 RUN,Rundle,park,3333.0,135.0,1.0,400,1.0,800,1.0,1.0,79,no_gap
 RUN,Rundle,transit_stop,3333.0,135.0,0.9991,400,1.0,800,1.0,0.9991,161,no_gap
 RUN,Rundle,community_centre,3333.0,135.0,0.4995,800,1.0,1600,1.0,0.4784,781,gap
 RUN,Rundle,rec_centre,3333.0,135.0,1.0,2000,1.0,5000,1.0,1.0,1251,no_gap
 RUN,Rundle,library,3333.0,135.0,1.0,2000,1.0,5000,1.0,1.0,1232,no_gap
 RUN,Rundle,playground|city,3333.0,135.0,0.3999,400,0.9961,800,1.0,0.3746,477,gap
-RUN,Rundle,playground|private,3333.0,135.0,0.97,400,1.0,800,1.0,0.9687,177,no_gap
+RUN,Rundle,playground|private,3333.0,135.0,0.9985,400,1.0,800,1.0,0.9984,172,no_gap
 RUN,Rundle,park|city,3333.0,135.0,1.0,400,1.0,800,1.0,1.0,82,no_gap
 RUN,Rundle,park|private,3333.0,135.0,1.0,400,1.0,800,1.0,1.0,79,no_gap
 RUT,Rutland Park,playground,789.0,15.0,0.8238,400,1.0,800,0.7333,0.8254,268,no_gap
@@ -2249,14 +2249,14 @@ TEM,Temple,playground|city,3559.0,1.0,0.3984,400,0.9522,800,0.0,0.3987,487,gap
 TEM,Temple,playground|private,3559.0,1.0,0.9969,400,1.0,800,1.0,0.9969,194,no_gap
 TEM,Temple,park|city,3559.0,1.0,1.0,400,1.0,800,1.0,1.0,89,no_gap
 TEM,Temple,park|private,3559.0,1.0,1.0,400,1.0,800,1.0,1.0,87,no_gap
-THO,Thorncliffe,playground,3322.0,5.0,0.6358,400,1.0,800,1.0,0.6348,353,no_gap
+THO,Thorncliffe,playground,3322.0,5.0,0.7432,400,1.0,800,1.0,0.7425,310,no_gap
 THO,Thorncliffe,park,3322.0,5.0,1.0,400,1.0,800,1.0,1.0,77,no_gap
 THO,Thorncliffe,transit_stop,3322.0,5.0,1.0,400,1.0,800,1.0,1.0,138,no_gap
 THO,Thorncliffe,community_centre,3322.0,5.0,0.4503,800,1.0,1600,0.8,0.4491,794,gap
 THO,Thorncliffe,rec_centre,3322.0,5.0,0.9967,2000,1.0,5000,1.0,0.9967,993,no_gap
 THO,Thorncliffe,library,3322.0,5.0,0.9976,2000,1.0,5000,1.0,0.9976,953,no_gap
 THO,Thorncliffe,playground|city,3322.0,5.0,0.4551,400,0.9735,800,0.6,0.4555,424,gap
-THO,Thorncliffe,playground|private,3322.0,5.0,0.6358,400,1.0,800,1.0,0.6348,353,no_gap
+THO,Thorncliffe,playground|private,3322.0,5.0,0.7432,400,1.0,800,1.0,0.7425,310,no_gap
 THO,Thorncliffe,park|city,3322.0,5.0,1.0,400,1.0,800,1.0,1.0,77,no_gap
 THO,Thorncliffe,park|private,3322.0,5.0,1.0,400,1.0,800,1.0,1.0,77,no_gap
 TUS,Tuscany,playground,6812.0,146.0,0.989,400,1.0,800,1.0,0.9887,195,no_gap
@@ -2399,14 +2399,14 @@ WGT,Westgate,playground|city,1258.0,5.0,0.7933,400,1.0,800,0.0,0.7965,302,no_gap
 WGT,Westgate,playground|private,1258.0,5.0,0.8903,400,1.0,800,0.2,0.8931,270,no_gap
 WGT,Westgate,park|city,1258.0,5.0,1.0,400,1.0,800,1.0,1.0,129,no_gap
 WGT,Westgate,park|private,1258.0,5.0,1.0,400,1.0,800,1.0,1.0,129,no_gap
-WHI,Whitehorn,playground,3303.0,1.0,0.9927,400,1.0,800,1.0,0.9927,180,no_gap
+WHI,Whitehorn,playground,3303.0,1.0,0.9939,400,1.0,800,1.0,0.9939,171,no_gap
 WHI,Whitehorn,park,3303.0,1.0,1.0,400,1.0,800,1.0,1.0,88,no_gap
 WHI,Whitehorn,transit_stop,3303.0,1.0,0.9973,400,1.0,800,1.0,0.9973,160,no_gap
 WHI,Whitehorn,community_centre,3303.0,1.0,0.7048,800,1.0,1600,0.0,0.705,668,no_gap
 WHI,Whitehorn,rec_centre,3303.0,1.0,0.5671,2000,1.0,5000,1.0,0.5669,1928,no_gap
 WHI,Whitehorn,library,3303.0,1.0,0.5235,2000,1.0,5000,1.0,0.5233,1972,no_gap
 WHI,Whitehorn,playground|city,3303.0,1.0,0.901,400,1.0,800,1.0,0.901,220,no_gap
-WHI,Whitehorn,playground|private,3303.0,1.0,0.9927,400,1.0,800,1.0,0.9927,178,no_gap
+WHI,Whitehorn,playground|private,3303.0,1.0,0.9939,400,1.0,800,1.0,0.9939,167,no_gap
 WHI,Whitehorn,park|city,3303.0,1.0,1.0,400,1.0,800,1.0,1.0,88,no_gap
 WHI,Whitehorn,park|private,3303.0,1.0,1.0,400,1.0,800,1.0,1.0,88,no_gap
 WLD,Wildwood,playground,1085.0,24.0,0.6857,400,1.0,800,0.7083,0.6856,303,no_gap
