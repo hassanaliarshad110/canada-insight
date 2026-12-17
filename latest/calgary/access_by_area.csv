@@ -2380,15 +2380,15 @@ WHL,West Hillhurst,playground|private,3103.0,452.0,0.9372,400,1.0,800,0.9602,0.9
 WHL,West Hillhurst,park|city,3103.0,452.0,0.9948,400,1.0,800,0.9956,0.9947,140,no_gap
 WHL,West Hillhurst,park|private,3103.0,452.0,0.9948,400,1.0,800,0.9956,0.9947,135,no_gap
 WSP,West Springs,playground,5543.0,1023.0,0.978,400,1.0,800,1.0,0.9712,214,no_gap
-WSP,West Springs,park,5543.0,1023.0,1.0,400,1.0,800,1.0,1.0,79,no_gap
+WSP,West Springs,park,5543.0,1023.0,1.0,400,1.0,800,1.0,1.0,77,no_gap
 WSP,West Springs,transit_stop,5543.0,1023.0,0.9686,400,1.0,800,0.999,0.9591,161,no_gap
 WSP,West Springs,community_centre,5543.0,1023.0,0.015,800,0.348,1600,0.0,0.0196,>1600,gap
 WSP,West Springs,rec_centre,5543.0,1023.0,0.1146,2000,1.0,5000,0.0225,0.1447,2629,gap
 WSP,West Springs,library,5543.0,1023.0,0.0,2000,1.0,5000,0.0,0.0,3421,gap
 WSP,West Springs,playground|city,5543.0,1023.0,0.8472,400,1.0,800,1.0,0.8161,278,no_gap
 WSP,West Springs,playground|private,5543.0,1023.0,0.978,400,1.0,800,1.0,0.9712,214,no_gap
-WSP,West Springs,park|city,5543.0,1023.0,1.0,400,1.0,800,1.0,1.0,79,no_gap
-WSP,West Springs,park|private,5543.0,1023.0,1.0,400,1.0,800,1.0,1.0,79,no_gap
+WSP,West Springs,park|city,5543.0,1023.0,1.0,400,1.0,800,1.0,1.0,77,no_gap
+WSP,West Springs,park|private,5543.0,1023.0,1.0,400,1.0,800,1.0,1.0,77,no_gap
 WGT,Westgate,playground,1258.0,5.0,0.8903,400,1.0,800,0.2,0.8931,270,no_gap
 WGT,Westgate,park,1258.0,5.0,1.0,400,1.0,800,1.0,1.0,129,no_gap
 WGT,Westgate,transit_stop,1258.0,5.0,0.845,400,1.0,800,1.0,0.8444,219,no_gap
