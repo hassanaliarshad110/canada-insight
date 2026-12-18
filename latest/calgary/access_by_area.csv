@@ -949,14 +949,14 @@ FHT,Forest Heights,playground|city,1952.0,0.0,0.9836,400,1.0,800,,0.9836,181,no_
 FHT,Forest Heights,playground|private,1952.0,0.0,0.9928,400,1.0,800,,0.9928,175,no_gap
 FHT,Forest Heights,park|city,1952.0,0.0,1.0,400,1.0,800,,1.0,77,no_gap
 FHT,Forest Heights,park|private,1952.0,0.0,1.0,400,1.0,800,,1.0,77,no_gap
-FLN,Forest Lawn,playground,2408.0,43.0,0.8837,400,1.0,800,0.7907,0.8858,245,no_gap
+FLN,Forest Lawn,playground,2408.0,43.0,0.8837,400,1.0,800,0.7907,0.8858,244,no_gap
 FLN,Forest Lawn,park,2408.0,43.0,0.9963,400,1.0,800,0.9767,0.9966,158,no_gap
 FLN,Forest Lawn,transit_stop,2408.0,43.0,1.0,400,1.0,800,1.0,1.0,139,no_gap
 FLN,Forest Lawn,community_centre,2408.0,43.0,0.4161,800,1.0,1600,0.814,0.4096,853,gap
 FLN,Forest Lawn,rec_centre,2408.0,43.0,1.0,2000,1.0,5000,1.0,1.0,958,no_gap
 FLN,Forest Lawn,library,2408.0,43.0,1.0,2000,1.0,5000,1.0,1.0,1107,no_gap
 FLN,Forest Lawn,playground|city,2408.0,43.0,0.6458,400,0.9954,800,0.6047,0.6511,313,no_gap
-FLN,Forest Lawn,playground|private,2408.0,43.0,0.8837,400,1.0,800,0.7907,0.8858,245,no_gap
+FLN,Forest Lawn,playground|private,2408.0,43.0,0.8837,400,1.0,800,0.7907,0.8858,244,no_gap
 FLN,Forest Lawn,park|city,2408.0,43.0,0.9963,400,1.0,800,0.9767,0.9966,158,no_gap
 FLN,Forest Lawn,park|private,2408.0,43.0,0.9963,400,1.0,800,0.9767,0.9966,158,no_gap
 FLI,Forest Lawn Industrial,playground,27.0,0.0,0.0,400,1.0,800,,0.0,456,too_few_homes
