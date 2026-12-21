@@ -1089,14 +1089,14 @@ HAR,Harvest Hills,playground|city,3281.0,208.0,0.7159,400,0.9692,800,0.8317,0.70
 HAR,Harvest Hills,playground|private,3281.0,208.0,0.9077,400,1.0,800,0.9183,0.9069,228,no_gap
 HAR,Harvest Hills,park|city,3281.0,208.0,1.0,400,1.0,800,1.0,1.0,78,no_gap
 HAR,Harvest Hills,park|private,3281.0,208.0,1.0,400,1.0,800,1.0,1.0,75,no_gap
-HSN,Haskayne,playground,1388.0,1242.0,0.6859,400,0.9993,800,0.6747,0.7917,273,no_gap
+HSN,Haskayne,playground,1388.0,1242.0,0.7313,400,1.0,800,0.7254,0.7917,247,no_gap
 HSN,Haskayne,park,1388.0,1242.0,1.0,400,1.0,800,1.0,1.0,64,no_gap
 HSN,Haskayne,transit_stop,1388.0,1242.0,0.4316,400,0.768,800,0.3712,0.9583,460,gap_check
 HSN,Haskayne,community_centre,1388.0,1242.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap_check
 HSN,Haskayne,rec_centre,1388.0,1242.0,0.0,2000,0.0,5000,0.0,0.0,>5000,gap_check
 HSN,Haskayne,library,1388.0,1242.0,0.0,2000,0.0,5000,0.0,0.0,>5000,gap_check
 HSN,Haskayne,playground|city,1388.0,1242.0,0.6859,400,0.9993,800,0.6747,0.7917,273,no_gap
-HSN,Haskayne,playground|private,1388.0,1242.0,0.6859,400,0.9993,800,0.6747,0.7917,273,no_gap
+HSN,Haskayne,playground|private,1388.0,1242.0,0.7313,400,1.0,800,0.7254,0.7917,247,no_gap
 HSN,Haskayne,park|city,1388.0,1242.0,1.0,400,1.0,800,1.0,1.0,67,no_gap
 HSN,Haskayne,park|private,1388.0,1242.0,1.0,400,1.0,800,1.0,1.0,64,no_gap
 HAW,Hawkwood,playground,3325.0,1.0,0.9931,400,1.0,800,1.0,0.9931,180,no_gap

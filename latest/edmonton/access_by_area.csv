@@ -59,16 +59,16 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5458,Allard,playground|private,3017.0,211.0,0.3364,400,0.8919,800,0.1517,0.3503,438,gap
 5458,Allard,park|city,3017.0,211.0,1.0,400,1.0,800,1.0,1.0,104,no_gap
 5458,Allard,park|private,3017.0,211.0,1.0,400,1.0,800,1.0,1.0,104,no_gap
-5010,Allendale,playground,1086.0,75.0,0.5617,400,1.0,800,0.5333,0.5638,378,no_gap
-5010,Allendale,park,1086.0,75.0,0.9963,400,1.0,800,1.0,0.996,188,no_gap
-5010,Allendale,transit_stop,1086.0,75.0,1.0,400,1.0,800,1.0,1.0,144,no_gap
-5010,Allendale,community_centre,1086.0,75.0,1.0,800,1.0,1600,1.0,1.0,417,no_gap
-5010,Allendale,rec_centre,1086.0,75.0,0.0,2000,1.0,5000,0.0,0.0,2441,gap
-5010,Allendale,library,1086.0,75.0,0.6197,2000,1.0,5000,0.6267,0.6192,1916,no_gap
-5010,Allendale,playground|city,1086.0,75.0,0.5617,400,1.0,800,0.5333,0.5638,378,no_gap
-5010,Allendale,playground|private,1086.0,75.0,0.5617,400,1.0,800,0.5333,0.5638,378,no_gap
-5010,Allendale,park|city,1086.0,75.0,0.9963,400,1.0,800,1.0,0.996,189,no_gap
-5010,Allendale,park|private,1086.0,75.0,0.9963,400,1.0,800,1.0,0.996,188,no_gap
+5010,Allendale,playground,1085.0,74.0,0.5613,400,1.0,800,0.527,0.5638,379,no_gap
+5010,Allendale,park,1085.0,74.0,0.9963,400,1.0,800,1.0,0.996,189,no_gap
+5010,Allendale,transit_stop,1085.0,74.0,1.0,400,1.0,800,1.0,1.0,145,no_gap
+5010,Allendale,community_centre,1085.0,74.0,1.0,800,1.0,1600,1.0,1.0,417,no_gap
+5010,Allendale,rec_centre,1085.0,74.0,0.0,2000,1.0,5000,0.0,0.0,2440,gap
+5010,Allendale,library,1085.0,74.0,0.6203,2000,1.0,5000,0.6351,0.6192,1916,no_gap
+5010,Allendale,playground|city,1085.0,74.0,0.5613,400,1.0,800,0.527,0.5638,379,no_gap
+5010,Allendale,playground|private,1085.0,74.0,0.5613,400,1.0,800,0.527,0.5638,379,no_gap
+5010,Allendale,park|city,1085.0,74.0,0.9963,400,1.0,800,1.0,0.996,189,no_gap
+5010,Allendale,park|private,1085.0,74.0,0.9963,400,1.0,800,1.0,0.996,189,no_gap
 5505,Ambleside,playground,2740.0,41.0,0.7785,400,1.0,800,0.6341,0.7807,293,no_gap
 5505,Ambleside,park,2740.0,41.0,1.0,400,1.0,800,1.0,1.0,74,no_gap
 5505,Ambleside,transit_stop,2740.0,41.0,0.988,400,1.0,800,1.0,0.9878,167,no_gap
@@ -149,14 +149,14 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 6020,Avonmore,playground|private,925.0,16.0,0.7157,400,1.0,800,0.875,0.7129,294,no_gap
 6020,Avonmore,park|city,925.0,16.0,1.0,400,1.0,800,1.0,1.0,124,no_gap
 6020,Avonmore,park|private,925.0,16.0,1.0,400,1.0,800,1.0,1.0,112,no_gap
-2020,Balwin,playground,1476.0,14.0,0.8523,400,1.0,800,1.0,0.8509,222,no_gap
+2020,Balwin,playground,1476.0,14.0,0.8523,400,1.0,800,1.0,0.8509,223,no_gap
 2020,Balwin,park,1476.0,14.0,1.0,400,1.0,800,1.0,1.0,87,no_gap
 2020,Balwin,transit_stop,1476.0,14.0,0.9851,400,1.0,800,1.0,0.985,149,no_gap
 2020,Balwin,community_centre,1476.0,14.0,0.9424,800,1.0,1600,0.9286,0.9425,464,no_gap
 2020,Balwin,rec_centre,1476.0,14.0,0.8896,2000,1.0,5000,0.9286,0.8892,1505,no_gap
 2020,Balwin,library,1476.0,14.0,0.8449,2000,1.0,5000,1.0,0.8434,1775,no_gap
-2020,Balwin,playground|city,1476.0,14.0,0.6992,400,1.0,800,1.0,0.6963,295,no_gap
-2020,Balwin,playground|private,1476.0,14.0,0.8523,400,1.0,800,1.0,0.8509,222,no_gap
+2020,Balwin,playground|city,1476.0,14.0,0.6992,400,1.0,800,1.0,0.6963,296,no_gap
+2020,Balwin,playground|private,1476.0,14.0,0.8523,400,1.0,800,1.0,0.8509,223,no_gap
 2020,Balwin,park|city,1476.0,14.0,0.9411,400,1.0,800,1.0,0.9405,130,no_gap
 2020,Balwin,park|private,1476.0,14.0,1.0,400,1.0,800,1.0,1.0,87,no_gap
 2030,Bannerman,playground,1190.0,4.0,0.7538,400,1.0,800,1.0,0.753,320,no_gap
@@ -219,16 +219,16 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 3040,Beaumaris,playground|private,1694.0,1.0,0.637,400,1.0,800,0.0,0.6373,377,no_gap
 3040,Beaumaris,park|city,1694.0,1.0,1.0,400,1.0,800,1.0,1.0,127,no_gap
 3040,Beaumaris,park|private,1694.0,1.0,1.0,400,1.0,800,1.0,1.0,127,no_gap
-5040,Belgravia,playground,1008.0,72.0,0.7817,400,1.0,800,0.7917,0.781,280,no_gap
-5040,Belgravia,park,1008.0,72.0,1.0,400,1.0,800,1.0,1.0,95,no_gap
-5040,Belgravia,transit_stop,1008.0,72.0,1.0,400,1.0,800,1.0,1.0,156,no_gap
-5040,Belgravia,community_centre,1008.0,72.0,1.0,800,1.0,1600,1.0,1.0,352,no_gap
-5040,Belgravia,rec_centre,1008.0,72.0,0.0119,2000,1.0,5000,0.0278,0.0107,2368,gap
-5040,Belgravia,library,1008.0,72.0,0.0,2000,1.0,5000,0.0,0.0,2498,gap
-5040,Belgravia,playground|city,1008.0,72.0,0.7817,400,1.0,800,0.7917,0.781,280,no_gap
-5040,Belgravia,playground|private,1008.0,72.0,0.7817,400,1.0,800,0.7917,0.781,280,no_gap
-5040,Belgravia,park|city,1008.0,72.0,1.0,400,1.0,800,1.0,1.0,145,no_gap
-5040,Belgravia,park|private,1008.0,72.0,1.0,400,1.0,800,1.0,1.0,95,no_gap
+5040,Belgravia,playground,1007.0,72.0,0.7815,400,1.0,800,0.7917,0.7807,280,no_gap
+5040,Belgravia,park,1007.0,72.0,1.0,400,1.0,800,1.0,1.0,95,no_gap
+5040,Belgravia,transit_stop,1007.0,72.0,1.0,400,1.0,800,1.0,1.0,155,no_gap
+5040,Belgravia,community_centre,1007.0,72.0,1.0,800,1.0,1600,1.0,1.0,352,no_gap
+5040,Belgravia,rec_centre,1007.0,72.0,0.0119,2000,1.0,5000,0.0278,0.0107,2368,gap
+5040,Belgravia,library,1007.0,72.0,0.0,2000,1.0,5000,0.0,0.0,2498,gap
+5040,Belgravia,playground|city,1007.0,72.0,0.7815,400,1.0,800,0.7917,0.7807,280,no_gap
+5040,Belgravia,playground|private,1007.0,72.0,0.7815,400,1.0,800,0.7917,0.7807,280,no_gap
+5040,Belgravia,park|city,1007.0,72.0,1.0,400,1.0,800,1.0,1.0,145,no_gap
+5040,Belgravia,park|private,1007.0,72.0,1.0,400,1.0,800,1.0,1.0,95,no_gap
 2050,Belle Rive,playground,1266.0,42.0,0.7859,400,1.0,800,1.0,0.7786,294,no_gap
 2050,Belle Rive,park,1266.0,42.0,1.0,400,1.0,800,1.0,1.0,165,no_gap
 2050,Belle Rive,transit_stop,1266.0,42.0,1.0,400,1.0,800,1.0,1.0,114,no_gap
@@ -1059,16 +1059,16 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 5190,Falconer Heights,playground|private,753.0,0.0,0.5445,400,1.0,800,,0.5445,345,no_gap
 5190,Falconer Heights,park|city,753.0,0.0,1.0,400,1.0,800,,1.0,202,no_gap
 5190,Falconer Heights,park|private,753.0,0.0,1.0,400,1.0,800,,1.0,194,no_gap
-6230,Forest Heights,playground,1662.0,74.0,0.6215,400,1.0,800,0.7027,0.6178,339,no_gap
-6230,Forest Heights,park,1662.0,74.0,1.0,400,1.0,800,1.0,1.0,89,no_gap
-6230,Forest Heights,transit_stop,1662.0,74.0,0.9952,400,1.0,800,1.0,0.995,134,no_gap
-6230,Forest Heights,community_centre,1662.0,74.0,0.7635,800,1.0,1600,0.8649,0.7588,528,no_gap
-6230,Forest Heights,rec_centre,1662.0,74.0,1.0,2000,1.0,5000,1.0,1.0,1388,no_gap
-6230,Forest Heights,library,1662.0,74.0,1.0,2000,1.0,5000,1.0,1.0,1393,no_gap
-6230,Forest Heights,playground|city,1662.0,74.0,0.5854,400,1.0,800,0.6622,0.5819,364,no_gap
-6230,Forest Heights,playground|private,1662.0,74.0,0.6215,400,1.0,800,0.7027,0.6178,339,no_gap
-6230,Forest Heights,park|city,1662.0,74.0,1.0,400,1.0,800,1.0,1.0,89,no_gap
-6230,Forest Heights,park|private,1662.0,74.0,1.0,400,1.0,800,1.0,1.0,89,no_gap
+6230,Forest Heights,playground,1661.0,74.0,0.6213,400,1.0,800,0.7027,0.6175,339,no_gap
+6230,Forest Heights,park,1661.0,74.0,1.0,400,1.0,800,1.0,1.0,89,no_gap
+6230,Forest Heights,transit_stop,1661.0,74.0,0.9952,400,1.0,800,1.0,0.995,134,no_gap
+6230,Forest Heights,community_centre,1661.0,74.0,0.7634,800,1.0,1600,0.8649,0.7587,528,no_gap
+6230,Forest Heights,rec_centre,1661.0,74.0,1.0,2000,1.0,5000,1.0,1.0,1388,no_gap
+6230,Forest Heights,library,1661.0,74.0,1.0,2000,1.0,5000,1.0,1.0,1394,no_gap
+6230,Forest Heights,playground|city,1661.0,74.0,0.5852,400,1.0,800,0.6622,0.5816,364,no_gap
+6230,Forest Heights,playground|private,1661.0,74.0,0.6213,400,1.0,800,0.7027,0.6175,339,no_gap
+6230,Forest Heights,park|city,1661.0,74.0,1.0,400,1.0,800,1.0,1.0,89,no_gap
+6230,Forest Heights,park|private,1661.0,74.0,1.0,400,1.0,800,1.0,1.0,89,no_gap
 2280,Fraser,playground,1696.0,279.0,0.4729,400,0.9021,800,0.0036,0.5653,402,gap
 2280,Fraser,park,1696.0,279.0,0.9965,400,1.0,800,0.9928,0.9972,106,no_gap
 2280,Fraser,transit_stop,1696.0,279.0,0.9965,400,1.0,800,1.0,0.9958,125,no_gap
@@ -1689,16 +1689,16 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 6380,Lambton Industrial,playground|private,16.0,0.0,0.0,400,1.0,800,,0.0,755,too_few_homes
 6380,Lambton Industrial,park|city,16.0,0.0,0.0,400,1.0,800,,0.0,666,too_few_homes
 6380,Lambton Industrial,park|private,16.0,0.0,0.0,400,1.0,800,,0.0,644,too_few_homes
-5260,Lansdowne,playground,459.0,13.0,0.7996,400,1.0,800,0.8462,0.7982,296,no_gap
-5260,Lansdowne,park,459.0,13.0,1.0,400,1.0,800,1.0,1.0,97,no_gap
-5260,Lansdowne,transit_stop,459.0,13.0,0.8715,400,1.0,800,0.7692,0.8744,243,no_gap
-5260,Lansdowne,community_centre,459.0,13.0,1.0,800,1.0,1600,1.0,1.0,312,no_gap
-5260,Lansdowne,rec_centre,459.0,13.0,0.6514,2000,1.0,5000,0.6923,0.6502,1955,no_gap
-5260,Lansdowne,library,459.0,13.0,0.0,2000,1.0,5000,0.0,0.0,2960,gap
-5260,Lansdowne,playground|city,459.0,13.0,0.7691,400,1.0,800,0.6923,0.7713,296,no_gap
-5260,Lansdowne,playground|private,459.0,13.0,0.7996,400,1.0,800,0.8462,0.7982,296,no_gap
-5260,Lansdowne,park|city,459.0,13.0,1.0,400,1.0,800,1.0,1.0,97,no_gap
-5260,Lansdowne,park|private,459.0,13.0,1.0,400,1.0,800,1.0,1.0,97,no_gap
+5260,Lansdowne,playground,458.0,13.0,0.7991,400,1.0,800,0.8462,0.7978,297,no_gap
+5260,Lansdowne,park,458.0,13.0,1.0,400,1.0,800,1.0,1.0,97,no_gap
+5260,Lansdowne,transit_stop,458.0,13.0,0.8712,400,1.0,800,0.7692,0.8742,243,no_gap
+5260,Lansdowne,community_centre,458.0,13.0,1.0,800,1.0,1600,1.0,1.0,312,no_gap
+5260,Lansdowne,rec_centre,458.0,13.0,0.6507,2000,1.0,5000,0.6923,0.6494,1956,no_gap
+5260,Lansdowne,library,458.0,13.0,0.0,2000,1.0,5000,0.0,0.0,2962,gap
+5260,Lansdowne,playground|city,458.0,13.0,0.7686,400,1.0,800,0.6923,0.7708,297,no_gap
+5260,Lansdowne,playground|private,458.0,13.0,0.7991,400,1.0,800,0.8462,0.7978,297,no_gap
+5260,Lansdowne,park|city,458.0,13.0,1.0,400,1.0,800,1.0,1.0,97,no_gap
+5260,Lansdowne,park|private,458.0,13.0,1.0,400,1.0,800,1.0,1.0,97,no_gap
 6390,Larkspur,playground,1975.0,45.0,0.6876,400,1.0,800,1.0,0.6803,362,no_gap
 6390,Larkspur,park,1975.0,45.0,0.9327,400,1.0,800,1.0,0.9311,216,no_gap
 6390,Larkspur,transit_stop,1975.0,45.0,0.9048,400,1.0,800,1.0,0.9026,235,no_gap
@@ -1729,16 +1729,16 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 6444,Laurel,playground|private,4706.0,719.0,0.7493,400,0.9983,800,0.5772,0.7803,297,no_gap
 6444,Laurel,park|city,4706.0,719.0,0.9847,400,1.0,800,1.0,0.9819,132,no_gap
 6444,Laurel,park|private,4706.0,719.0,0.9994,400,1.0,800,1.0,0.9992,119,no_gap
-3270,Laurier Heights,playground,963.0,41.0,0.5701,400,1.0,800,0.6585,0.5662,375,no_gap
-3270,Laurier Heights,park,963.0,41.0,1.0,400,1.0,800,1.0,1.0,92,no_gap
-3270,Laurier Heights,transit_stop,963.0,41.0,0.8224,400,1.0,800,0.8293,0.8221,188,no_gap
-3270,Laurier Heights,community_centre,963.0,41.0,0.8744,800,1.0,1600,0.9268,0.872,495,no_gap
-3270,Laurier Heights,rec_centre,963.0,41.0,0.0062,2000,1.0,5000,0.0,0.0065,2768,gap
-3270,Laurier Heights,library,963.0,41.0,0.6407,2000,1.0,5000,0.7073,0.6377,1813,no_gap
-3270,Laurier Heights,playground|city,963.0,41.0,0.5701,400,1.0,800,0.6585,0.5662,375,no_gap
-3270,Laurier Heights,playground|private,963.0,41.0,0.5701,400,1.0,800,0.6585,0.5662,375,no_gap
-3270,Laurier Heights,park|city,963.0,41.0,0.9896,400,1.0,800,0.9512,0.9913,130,no_gap
-3270,Laurier Heights,park|private,963.0,41.0,1.0,400,1.0,800,1.0,1.0,92,no_gap
+3270,Laurier Heights,playground,961.0,41.0,0.5692,400,1.0,800,0.6585,0.5652,375,no_gap
+3270,Laurier Heights,park,961.0,41.0,1.0,400,1.0,800,1.0,1.0,92,no_gap
+3270,Laurier Heights,transit_stop,961.0,41.0,0.8221,400,1.0,800,0.8293,0.8217,187,no_gap
+3270,Laurier Heights,community_centre,961.0,41.0,0.8762,800,1.0,1600,0.9268,0.8739,495,no_gap
+3270,Laurier Heights,rec_centre,961.0,41.0,0.0062,2000,1.0,5000,0.0,0.0065,2765,gap
+3270,Laurier Heights,library,961.0,41.0,0.642,2000,1.0,5000,0.7073,0.6391,1811,no_gap
+3270,Laurier Heights,playground|city,961.0,41.0,0.5692,400,1.0,800,0.6585,0.5652,375,no_gap
+3270,Laurier Heights,playground|private,961.0,41.0,0.5692,400,1.0,800,0.6585,0.5652,375,no_gap
+3270,Laurier Heights,park|city,961.0,41.0,0.9896,400,1.0,800,0.9512,0.9913,131,no_gap
+3270,Laurier Heights,park|private,961.0,41.0,1.0,400,1.0,800,1.0,1.0,92,no_gap
 6400,Lee Ridge,playground,950.0,5.0,0.6063,400,1.0,800,0.6,0.6063,382,no_gap
 6400,Lee Ridge,park,950.0,5.0,0.8789,400,1.0,800,1.0,0.8783,247,no_gap
 6400,Lee Ridge,transit_stop,950.0,5.0,1.0,400,1.0,800,1.0,1.0,109,no_gap
@@ -2129,16 +2129,16 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 2560,Newton,playground|private,1176.0,9.0,0.6531,400,1.0,800,0.8889,0.6512,347,no_gap
 2560,Newton,park|city,1176.0,9.0,0.9184,400,1.0,800,1.0,0.9177,189,no_gap
 2560,Newton,park|private,1176.0,9.0,0.9184,400,1.0,800,1.0,0.9177,189,no_gap
-3310,North Glenora,playground,806.0,87.0,0.9392,400,1.0,800,0.954,0.9374,267,no_gap
-3310,North Glenora,park,806.0,87.0,1.0,400,1.0,800,1.0,1.0,153,no_gap
-3310,North Glenora,transit_stop,806.0,87.0,1.0,400,1.0,800,1.0,1.0,128,no_gap
-3310,North Glenora,community_centre,806.0,87.0,1.0,800,1.0,1600,1.0,1.0,344,no_gap
-3310,North Glenora,rec_centre,806.0,87.0,1.0,2000,1.0,5000,1.0,1.0,803,no_gap
-3310,North Glenora,library,806.0,87.0,1.0,2000,1.0,5000,1.0,1.0,1100,no_gap
-3310,North Glenora,playground|city,806.0,87.0,0.7122,400,1.0,800,0.8506,0.6954,354,no_gap
-3310,North Glenora,playground|private,806.0,87.0,0.9392,400,1.0,800,0.954,0.9374,267,no_gap
-3310,North Glenora,park|city,806.0,87.0,1.0,400,1.0,800,1.0,1.0,159,no_gap
-3310,North Glenora,park|private,806.0,87.0,1.0,400,1.0,800,1.0,1.0,153,no_gap
+3310,North Glenora,playground,804.0,87.0,0.9415,400,1.0,800,0.954,0.94,266,no_gap
+3310,North Glenora,park,804.0,87.0,1.0,400,1.0,800,1.0,1.0,153,no_gap
+3310,North Glenora,transit_stop,804.0,87.0,1.0,400,1.0,800,1.0,1.0,128,no_gap
+3310,North Glenora,community_centre,804.0,87.0,1.0,800,1.0,1600,1.0,1.0,344,no_gap
+3310,North Glenora,rec_centre,804.0,87.0,1.0,2000,1.0,5000,1.0,1.0,804,no_gap
+3310,North Glenora,library,804.0,87.0,1.0,2000,1.0,5000,1.0,1.0,1100,no_gap
+3310,North Glenora,playground|city,804.0,87.0,0.7139,400,1.0,800,0.8506,0.6974,353,no_gap
+3310,North Glenora,playground|private,804.0,87.0,0.9415,400,1.0,800,0.954,0.94,266,no_gap
+3310,North Glenora,park|city,804.0,87.0,1.0,400,1.0,800,1.0,1.0,159,no_gap
+3310,North Glenora,park|private,804.0,87.0,1.0,400,1.0,800,1.0,1.0,153,no_gap
 2580,Northmount,playground,1121.0,0.0,0.6512,400,1.0,800,,0.6512,326,no_gap
 2580,Northmount,park,1121.0,0.0,1.0,400,1.0,800,,1.0,143,no_gap
 2580,Northmount,transit_stop,1121.0,0.0,1.0,400,1.0,800,,1.0,177,no_gap
@@ -2289,16 +2289,16 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 4478,Pintail Landing,playground|private,3.0,0.0,0.0,400,0.6667,800,,0.0,786,too_few_homes
 4478,Pintail Landing,park|city,3.0,0.0,1.0,400,1.0,800,,1.0,104,too_few_homes
 4478,Pintail Landing,park|private,3.0,0.0,1.0,400,1.0,800,,1.0,104,too_few_homes
-5320,Pleasantview,playground,1816.0,65.0,0.7731,400,1.0,800,0.9385,0.767,258,no_gap
-5320,Pleasantview,park,1816.0,65.0,0.8811,400,1.0,800,1.0,0.8766,96,no_gap
-5320,Pleasantview,transit_stop,1816.0,65.0,0.9983,400,1.0,800,1.0,0.9983,188,no_gap
-5320,Pleasantview,community_centre,1816.0,65.0,0.9862,800,1.0,1600,0.9692,0.9869,442,no_gap
-5320,Pleasantview,rec_centre,1816.0,65.0,0.8309,2000,1.0,5000,0.8462,0.8304,1743,no_gap
-5320,Pleasantview,library,1816.0,65.0,0.9449,2000,1.0,5000,0.8615,0.948,1595,no_gap
-5320,Pleasantview,playground|city,1816.0,65.0,0.7731,400,1.0,800,0.9385,0.767,258,no_gap
-5320,Pleasantview,playground|private,1816.0,65.0,0.7731,400,1.0,800,0.9385,0.767,258,no_gap
-5320,Pleasantview,park|city,1816.0,65.0,0.8811,400,1.0,800,1.0,0.8766,112,no_gap
-5320,Pleasantview,park|private,1816.0,65.0,0.8811,400,1.0,800,1.0,0.8766,96,no_gap
+5320,Pleasantview,playground,1815.0,65.0,0.773,400,1.0,800,0.9385,0.7669,258,no_gap
+5320,Pleasantview,park,1815.0,65.0,0.881,400,1.0,800,1.0,0.8766,96,no_gap
+5320,Pleasantview,transit_stop,1815.0,65.0,0.9983,400,1.0,800,1.0,0.9983,188,no_gap
+5320,Pleasantview,community_centre,1815.0,65.0,0.9862,800,1.0,1600,0.9692,0.9869,442,no_gap
+5320,Pleasantview,rec_centre,1815.0,65.0,0.8309,2000,1.0,5000,0.8462,0.8303,1743,no_gap
+5320,Pleasantview,library,1815.0,65.0,0.9449,2000,1.0,5000,0.8615,0.948,1595,no_gap
+5320,Pleasantview,playground|city,1815.0,65.0,0.773,400,1.0,800,0.9385,0.7669,258,no_gap
+5320,Pleasantview,playground|private,1815.0,65.0,0.773,400,1.0,800,0.9385,0.7669,258,no_gap
+5320,Pleasantview,park|city,1815.0,65.0,0.881,400,1.0,800,1.0,0.8766,112,no_gap
+5320,Pleasantview,park|private,1815.0,65.0,0.881,400,1.0,800,1.0,0.8766,96,no_gap
 6580,Pollard Meadows,playground,1527.0,5.0,0.8153,400,1.0,800,0.6,0.816,284,no_gap
 6580,Pollard Meadows,park,1527.0,5.0,0.9784,400,1.0,800,1.0,0.9783,150,no_gap
 6580,Pollard Meadows,transit_stop,1527.0,5.0,1.0,400,1.0,800,1.0,1.0,109,no_gap
@@ -2749,16 +2749,16 @@ code,name,amenity,units,units_built_since_2021,share_within_primary,primary_m,sh
 6690,Southeast Industrial,playground|private,1.0,0.0,0.0,400,0.0,800,,0.0,>800,too_few_homes
 6690,Southeast Industrial,park|city,1.0,0.0,1.0,400,1.0,800,,1.0,126,too_few_homes
 6690,Southeast Industrial,park|private,1.0,0.0,1.0,400,1.0,800,,1.0,126,too_few_homes
-1230,Spruce Avenue,playground,998.0,48.0,0.5762,400,1.0,800,0.875,0.5611,328,no_gap
-1230,Spruce Avenue,park,998.0,48.0,1.0,400,1.0,800,1.0,1.0,195,no_gap
-1230,Spruce Avenue,transit_stop,998.0,48.0,1.0,400,1.0,800,1.0,1.0,99,no_gap
-1230,Spruce Avenue,community_centre,998.0,48.0,1.0,800,1.0,1600,1.0,1.0,383,no_gap
-1230,Spruce Avenue,rec_centre,998.0,48.0,1.0,2000,1.0,5000,1.0,1.0,1232,no_gap
-1230,Spruce Avenue,library,998.0,48.0,1.0,2000,1.0,5000,1.0,1.0,694,no_gap
-1230,Spruce Avenue,playground|city,998.0,48.0,0.5251,400,1.0,800,0.875,0.5074,351,no_gap
-1230,Spruce Avenue,playground|private,998.0,48.0,0.5762,400,1.0,800,0.875,0.5611,328,no_gap
-1230,Spruce Avenue,park|city,998.0,48.0,1.0,400,1.0,800,1.0,1.0,195,no_gap
-1230,Spruce Avenue,park|private,998.0,48.0,1.0,400,1.0,800,1.0,1.0,195,no_gap
+1230,Spruce Avenue,playground,995.0,48.0,0.5749,400,1.0,800,0.875,0.5597,328,no_gap
+1230,Spruce Avenue,park,995.0,48.0,1.0,400,1.0,800,1.0,1.0,197,no_gap
+1230,Spruce Avenue,transit_stop,995.0,48.0,1.0,400,1.0,800,1.0,1.0,99,no_gap
+1230,Spruce Avenue,community_centre,995.0,48.0,1.0,800,1.0,1600,1.0,1.0,384,no_gap
+1230,Spruce Avenue,rec_centre,995.0,48.0,1.0,2000,1.0,5000,1.0,1.0,1232,no_gap
+1230,Spruce Avenue,library,995.0,48.0,1.0,2000,1.0,5000,1.0,1.0,697,no_gap
+1230,Spruce Avenue,playground|city,995.0,48.0,0.5236,400,1.0,800,0.875,0.5058,351,no_gap
+1230,Spruce Avenue,playground|private,995.0,48.0,0.5749,400,1.0,800,0.875,0.5597,328,no_gap
+1230,Spruce Avenue,park|city,995.0,48.0,1.0,400,1.0,800,1.0,1.0,197,no_gap
+1230,Spruce Avenue,park|private,995.0,48.0,1.0,400,1.0,800,1.0,1.0,197,no_gap
 4474,Starling,playground,956.0,202.0,0.3462,400,0.999,800,0.0644,0.4218,457,gap
 4474,Starling,park,956.0,202.0,1.0,400,1.0,800,1.0,1.0,110,no_gap
 4474,Starling,transit_stop,956.0,202.0,0.9885,400,1.0,800,0.9901,0.9881,171,no_gap
