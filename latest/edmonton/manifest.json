@@ -1,6 +1,6 @@
 {
  "city": "edmonton",
- "built_at": "2026-12-22T18:42:19Z",
+ "built_at": "2026-12-23T18:51:18Z",
  "version": "0.5.0",
  "files": [
   "access.json",
@@ -22,22 +22,22 @@
   "wards.geojson"
  ],
  "sha256": {
-  "access.json": "a4ba5bb059d312830d6e3aff696e196ab786e16a2a51bdffa0a792f94f6d9fcb",
-  "access_by_area.csv": "d80cf8aa513d83eb03b7093da53171e75f5c59663493a8f6830ab7af3a85a8c9",
+  "access.json": "3c40f25fa441991bdbd5b1f6c9b835406422fee7d703578d9a3c13e9dbd402d5",
+  "access_by_area.csv": "ddd12852201b245b0cc0900fff8634a262f473162923752df7b6d22b394b6783",
   "amenities/community_centre.geojson": "d37f5bbd5200807c74889060e05219a3e241943b8299507bc17a1ef26cb976ab",
   "amenities/library.geojson": "d4221d17af168c06b1fd173544ba2349b34334ef7c18cc325880a04959ad02bd",
   "amenities/park-city.geojson": "510b4341bf6a5f775541c3b709389fb5f8f2c3bec4d649771cff3fc612a77a8f",
-  "amenities/park-private.geojson": "8a314235de1928431865b58854be2b9478b10b1e12f134d5608221a6ecd01889",
-  "amenities/park.geojson": "8a314235de1928431865b58854be2b9478b10b1e12f134d5608221a6ecd01889",
+  "amenities/park-private.geojson": "b963529afa89e4848eaa6377d04f6037191e4b455fa26f8412888e827d25d4e2",
+  "amenities/park.geojson": "b963529afa89e4848eaa6377d04f6037191e4b455fa26f8412888e827d25d4e2",
   "amenities/playground-city.geojson": "814361185b891fe873a941bcd57dffff1d94019ab5f0302f06ba51e573545b04",
-  "amenities/playground-private.geojson": "4fd24c12d5aca28dd171e4726298d3d7942d45f23bbb2dd5600d5437738981d2",
-  "amenities/playground.geojson": "d8358f4ea651b80227492b94f2887875921de7eb158520712a78045429714178",
+  "amenities/playground-private.geojson": "526a270954ae554dc8aef1ecd0e26a485ab9d66147486deb73da065f5cc70a62",
+  "amenities/playground.geojson": "ab4d3f58ec5bb05723e85918222a44cf37def161fb0c8dda5bb6f995f974d666",
   "amenities/rec_centre.geojson": "5a45a6c4f92fa8c3899b3816d1b7cb8599005a5f9c2804aae87954139637cf3b",
   "amenities/transit_stop.geojson": "6b15537a9ce4b0878f290fd216bd45a4f9fa32f152a91eb4f951f5043a1d5886",
   "areas.geojson": "48a47849b363cb5e9ba1e435e5090f2768704620d34ed7d475e3024fd3be73f5",
-  "osm_features.json": "34f8516b3446a976d4f9fab2bb6359f41eda34bf168fd7ab2c842eda46616be1",
-  "quality.json": "0268d0b5d7642d1bf6e912f00202b957e624452490766d1e3e78409041f5c9c2",
-  "sources.json": "96e46abc66fe68aff8f6660555e64d447e8724448aaec0f6c30f1746dbd2b052",
+  "osm_features.json": "bde03cd5358e358f53dc9e2e02394dfd7921f406aaecc6b4744aa8c99bebb77d",
+  "quality.json": "ed5c6bd0c184f988907ff0480d7e6c30306f8402ed45cedf1898a4f79387973e",
+  "sources.json": "42ce9cbc0732f2987c6520cf741960bde085afcb762095e6586d3dc3e4915678",
   "wards.geojson": "c54d88ab04fd1a0e0d74579720a30ca535e755546234f9ce25a49e0062b46704"
  }
 }
