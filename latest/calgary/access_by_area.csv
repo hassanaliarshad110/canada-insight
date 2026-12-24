@@ -1707,7 +1707,7 @@ PCK,Pine Creek,rec_centre,1756.0,1598.0,0.0,2000,0.9505,5000,0.0,0.0,4243,gap_ch
 PCK,Pine Creek,library,1756.0,1598.0,0.0,2000,0.9618,5000,0.0,0.0,4240,gap_check
 PCK,Pine Creek,playground|city,1756.0,1598.0,0.9408,400,1.0,800,0.9362,0.9934,183,no_gap
 PCK,Pine Creek,playground|private,1756.0,1598.0,0.9408,400,1.0,800,0.9362,0.9934,183,no_gap
-PCK,Pine Creek,park|city,1756.0,1598.0,0.8855,400,0.9937,800,0.8761,1.0,120,no_gap
+PCK,Pine Creek,park|city,1756.0,1598.0,0.8907,400,1.0,800,0.8817,1.0,100,no_gap
 PCK,Pine Creek,park|private,1756.0,1598.0,1.0,400,1.0,800,1.0,1.0,71,no_gap
 PIN,Pineridge,playground,3636.0,22.0,0.8905,400,1.0,800,1.0,0.8899,216,no_gap
 PIN,Pineridge,park,3636.0,22.0,1.0,400,1.0,800,1.0,1.0,86,no_gap
@@ -2029,14 +2029,14 @@ SHG,Shaganappi,playground|city,1223.0,265.0,0.7334,400,1.0,800,0.3321,0.831,316,
 SHG,Shaganappi,playground|private,1223.0,265.0,1.0,400,1.0,800,1.0,1.0,223,no_gap
 SHG,Shaganappi,park|city,1223.0,265.0,0.9926,400,1.0,800,1.0,0.9894,220,no_gap
 SHG,Shaganappi,park|private,1223.0,265.0,0.9926,400,1.0,800,1.0,0.9894,220,no_gap
-SHS,Shawnee Slopes,playground,1489.0,257.0,0.9543,400,1.0,800,1.0,0.934,176,no_gap
+SHS,Shawnee Slopes,playground,1489.0,257.0,0.9543,400,1.0,800,1.0,0.934,177,no_gap
 SHS,Shawnee Slopes,park,1489.0,257.0,1.0,400,1.0,800,1.0,1.0,88,no_gap
 SHS,Shawnee Slopes,transit_stop,1489.0,257.0,1.0,400,1.0,800,1.0,1.0,146,no_gap
 SHS,Shawnee Slopes,community_centre,1489.0,257.0,0.0,800,0.0866,1600,0.0,0.0,>1600,gap
 SHS,Shawnee Slopes,rec_centre,1489.0,257.0,0.002,2000,1.0,5000,0.0,0.0029,2791,gap
 SHS,Shawnee Slopes,library,1489.0,257.0,0.0,2000,1.0,5000,0.0,0.0,3103,gap
 SHS,Shawnee Slopes,playground|city,1489.0,257.0,0.9543,400,1.0,800,1.0,0.934,177,no_gap
-SHS,Shawnee Slopes,playground|private,1489.0,257.0,0.9543,400,1.0,800,1.0,0.934,176,no_gap
+SHS,Shawnee Slopes,playground|private,1489.0,257.0,0.9543,400,1.0,800,1.0,0.934,177,no_gap
 SHS,Shawnee Slopes,park|city,1489.0,257.0,1.0,400,1.0,800,1.0,1.0,88,no_gap
 SHS,Shawnee Slopes,park|private,1489.0,257.0,1.0,400,1.0,800,1.0,1.0,88,no_gap
 SHN,Shawnessy,playground,3361.0,119.0,0.989,400,1.0,800,1.0,0.9886,199,no_gap
