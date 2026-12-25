@@ -1,14 +1,14 @@
 {
  "city": "calgary",
- "built_at": "2026-12-24T18:14:59Z",
- "overall": "fail",
+ "built_at": "2026-12-25T18:12:36Z",
+ "overall": "warn",
  "checks": [
   {
    "source": "calgary.areas",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (23 days ago; expected within 400)",
-   "value": 23,
+   "detail": "last updated by the publisher 2026-12-01 (24 days ago; expected within 400)",
+   "value": 24,
    "threshold": 400
   },
   {
@@ -47,8 +47,8 @@
    "source": "calgary.wards",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (23 days ago; expected within 45)",
-   "value": 23,
+   "detail": "last updated by the publisher 2026-12-01 (24 days ago; expected within 45)",
+   "value": 24,
    "threshold": 45
   },
   {
@@ -71,8 +71,8 @@
    "source": "calgary.homes",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-22 (2 days ago; expected within 400)",
-   "value": 2,
+   "detail": "last updated by the publisher 2026-12-22 (3 days ago; expected within 400)",
+   "value": 3,
    "threshold": 400
   },
   {
@@ -135,8 +135,8 @@
    "source": "calgary.amenity.playground",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-22 (2 days ago; expected within 45)",
-   "value": 2,
+   "detail": "last updated by the publisher 2026-12-22 (3 days ago; expected within 45)",
+   "value": 3,
    "threshold": 45
   },
   {
@@ -175,8 +175,8 @@
    "source": "calgary.amenity.park",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-24 (0 days ago; expected within 45)",
-   "value": 0,
+   "detail": "last updated by the publisher 2026-12-24 (1 days ago; expected within 45)",
+   "value": 1,
    "threshold": 45
   },
   {
@@ -199,8 +199,8 @@
    "source": "calgary.amenity.park",
    "check": "count_change",
    "status": "pass",
-   "detail": "2,961 rows against 2,959 in the previous build (+0.1%)",
-   "value": 0.0007,
+   "detail": "2,961 rows against 2,961 in the previous build (+0.0%)",
+   "value": 0.0,
    "threshold": 0.05
   },
   {
@@ -215,8 +215,8 @@
    "source": "calgary.amenity.transit_stop",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-03 (21 days ago; expected within 120)",
-   "value": 21,
+   "detail": "last updated by the publisher 2026-12-03 (22 days ago; expected within 120)",
+   "value": 22,
    "threshold": 120
   },
   {
@@ -255,8 +255,8 @@
    "source": "calgary.amenity.community_centre",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (23 days ago; expected within 45)",
-   "value": 23,
+   "detail": "last updated by the publisher 2026-12-01 (24 days ago; expected within 45)",
+   "value": 24,
    "threshold": 45
   },
   {
@@ -295,8 +295,8 @@
    "source": "calgary.amenity.rec_centre",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-22 (2 days ago; expected within 45)",
-   "value": 2,
+   "detail": "last updated by the publisher 2026-12-22 (3 days ago; expected within 45)",
+   "value": 3,
    "threshold": 45
   },
   {
@@ -335,8 +335,8 @@
    "source": "calgary.amenity.library",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-01 (23 days ago; expected within 45)",
-   "value": 23,
+   "detail": "last updated by the publisher 2026-12-01 (24 days ago; expected within 45)",
+   "value": 24,
    "threshold": 45
   },
   {
@@ -382,9 +382,9 @@
   {
    "source": "calgary.osm",
    "check": "count_change",
-   "status": "fail",
-   "detail": "4,408 rows against 944 in the previous build (+366.9%)",
-   "value": 3.6695,
+   "status": "pass",
+   "detail": "4,408 rows against 4,408 in the previous build (+0.0%)",
+   "value": 0.0,
    "threshold": 0.05
   },
   {
@@ -399,7 +399,7 @@
    "source": "calgary.people.city_actual",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-24 (0 days ago; expected within 7)",
+   "detail": "last updated by the publisher 2026-12-25 (0 days ago; expected within 7)",
    "value": 0,
    "threshold": 7
   },
@@ -415,7 +415,7 @@
    "source": "calgary.people.city_pace",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-24 (0 days ago; expected within 7)",
+   "detail": "last updated by the publisher 2026-12-25 (0 days ago; expected within 7)",
    "value": 0,
    "threshold": 7
   },
@@ -431,7 +431,7 @@
    "source": "calgary.people.model",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-24 (0 days ago; expected within 7)",
+   "detail": "last updated by the publisher 2026-12-25 (0 days ago; expected within 7)",
    "value": 0,
    "threshold": 7
   },
@@ -447,7 +447,7 @@
    "source": "calgary.people.census2021",
    "check": "stale",
    "status": "pass",
-   "detail": "last updated by the publisher 2026-12-24 (0 days ago; expected within 7)",
+   "detail": "last updated by the publisher 2026-12-25 (0 days ago; expected within 7)",
    "value": 0,
    "threshold": 7
   }
