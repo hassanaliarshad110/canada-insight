@@ -2220,7 +2220,7 @@ SDC,Sundance,playground|private,3344.0,0.0,0.7344,400,1.0,800,,0.7344,302,no_gap
 SDC,Sundance,park|city,3344.0,0.0,1.0,400,1.0,800,,1.0,92,no_gap
 SDC,Sundance,park|private,3344.0,0.0,1.0,400,1.0,800,,1.0,87,no_gap
 SSD,Sunnyside,playground,2589.0,153.0,0.9424,400,1.0,800,0.085,0.9963,173,no_gap
-SSD,Sunnyside,park,2589.0,153.0,1.0,400,1.0,800,1.0,1.0,45,no_gap
+SSD,Sunnyside,park,2589.0,153.0,1.0,400,1.0,800,1.0,1.0,63,no_gap
 SSD,Sunnyside,transit_stop,2589.0,153.0,1.0,400,1.0,800,1.0,1.0,115,no_gap
 SSD,Sunnyside,community_centre,2589.0,153.0,0.9343,800,1.0,1600,0.9608,0.9327,596,no_gap
 SSD,Sunnyside,rec_centre,2589.0,153.0,0.0398,2000,1.0,5000,0.0,0.0423,2576,gap
@@ -2228,7 +2228,7 @@ SSD,Sunnyside,library,2589.0,153.0,0.9189,2000,1.0,5000,1.0,0.9138,1794,no_gap
 SSD,Sunnyside,playground|city,2589.0,153.0,0.4565,400,0.9911,800,0.0,0.4852,415,gap
 SSD,Sunnyside,playground|private,2589.0,153.0,0.9424,400,1.0,800,0.085,0.9963,173,no_gap
 SSD,Sunnyside,park|city,2589.0,153.0,1.0,400,1.0,800,1.0,1.0,63,no_gap
-SSD,Sunnyside,park|private,2589.0,153.0,1.0,400,1.0,800,1.0,1.0,45,no_gap
+SSD,Sunnyside,park|private,2589.0,153.0,1.0,400,1.0,800,1.0,1.0,63,no_gap
 TAR,Taradale,playground,4496.0,0.0,0.9902,400,1.0,800,,0.9899,203,no_gap
 TAR,Taradale,park,4496.0,0.0,1.0,400,1.0,800,,1.0,72,no_gap
 TAR,Taradale,transit_stop,4496.0,0.0,1.0,400,1.0,800,,1.0,134,no_gap
