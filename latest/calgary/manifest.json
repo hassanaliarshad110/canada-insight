@@ -1,6 +1,6 @@
 {
  "city": "calgary",
- "built_at": "2026-12-29T19:29:25Z",
+ "built_at": "2026-12-30T19:00:27Z",
  "version": "0.5.0",
  "files": [
   "access.json",
@@ -22,7 +22,7 @@
   "wards.geojson"
  ],
  "sha256": {
-  "access.json": "8c8ee3a3050e899640a8840088a7b8f8c2ccfe1ab76874bb43a25e144038f3b6",
+  "access.json": "f1be09e95b612ba3d147bbce57b05455ef500228f0bbc6e833dadc2619fdd271",
   "access_by_area.csv": "787ac5137563b10eb3b8a4828ac3547060b0f78c24fb25398c8ffdcf89ac230a",
   "amenities/community_centre.geojson": "4622874c89276dbb7f7ecb29dd63d7a42ce803f7596b75979160e90fed676596",
   "amenities/library.geojson": "83dba4b9219b1568fd17becd1ac85527a539e18261d6eef100ed1d0340b93c4f",
@@ -35,9 +35,9 @@
   "amenities/rec_centre.geojson": "427825540e8914ec7a57a7c1326d1f98025e0069e69177a27c8c8e26eb827d18",
   "amenities/transit_stop.geojson": "982dac2fc37a19c0a59cffa332894716e31ba4ca72221b29f30e688097e00fef",
   "areas.geojson": "5774814aa8b165236cd3be322edeaf0d2313505378abef9bb6b9d7fd2f2d2027",
-  "osm_features.json": "03fe30a5986f56072e832c1c234ea5a6ef58a972b8c1d7cb97ca0ecdbddca133",
-  "quality.json": "b7262d9bf7d3075f7ce11b684189558b3274ae27f3195fd6d63790b1f3a3cfb0",
-  "sources.json": "fbf125d960b4b0091e6557924cbadca88c15b8c3dee93251c5d2ec51f6bd0eab",
+  "osm_features.json": "6e4eee9ddd32fd24d28f4bc698e3d39c681c385bea360088c721fc1793b63d4f",
+  "quality.json": "a3994b41fcd0d64448af343222bf2ffa6f97ba70f0fbc58ef6cd3fa8030121cc",
+  "sources.json": "ff303795c23a047dd12fdbd27818c2a8c35f689574be3bd559464d3292f46d49",
   "wards.geojson": "25c4cdf1f21213aaba80933f5b066a2c5e5f3f2865f2e878f056a60395b122bf"
  }
 }
