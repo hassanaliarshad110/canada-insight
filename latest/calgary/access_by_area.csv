@@ -1780,7 +1780,7 @@ RAN,Ranchlands,playground|private,2878.0,0.0,1.0,400,1.0,800,,1.0,167,no_gap
 RAN,Ranchlands,park|city,2878.0,0.0,1.0,400,1.0,800,,1.0,83,no_gap
 RAN,Ranchlands,park|private,2878.0,0.0,1.0,400,1.0,800,,1.0,82,no_gap
 RVW,Rangeview,playground,1915.0,1355.0,0.423,400,0.9368,800,0.5705,1.0,315,gap_check
-RVW,Rangeview,park,1915.0,1355.0,0.707,400,1.0,800,0.9122,1.0,109,no_gap
+RVW,Rangeview,park,1915.0,1355.0,0.707,400,1.0,800,0.9122,1.0,108,no_gap
 RVW,Rangeview,transit_stop,1915.0,1355.0,0.0,400,0.0016,800,0.0,0.0,>800,gap_check
 RVW,Rangeview,community_centre,1915.0,1355.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap_check
 RVW,Rangeview,rec_centre,1915.0,1355.0,0.8402,2000,1.0,5000,0.7993,0.0,1822,no_gap
@@ -1788,7 +1788,7 @@ RVW,Rangeview,library,1915.0,1355.0,0.895,2000,1.0,5000,0.8546,0.8824,1770,no_ga
 RVW,Rangeview,playground|city,1915.0,1355.0,0.423,400,0.9368,800,0.5705,1.0,315,gap_check
 RVW,Rangeview,playground|private,1915.0,1355.0,0.423,400,0.9368,800,0.5705,1.0,315,gap_check
 RVW,Rangeview,park|city,1915.0,1355.0,0.6005,400,1.0,800,0.7624,1.0,152,no_gap
-RVW,Rangeview,park|private,1915.0,1355.0,0.707,400,1.0,800,0.9122,1.0,109,no_gap
+RVW,Rangeview,park|private,1915.0,1355.0,0.707,400,1.0,800,0.9122,1.0,108,no_gap
 RED,Red Carpet,playground,478.0,1.0,1.0,400,1.0,800,1.0,1.0,334,no_gap
 RED,Red Carpet,park,478.0,1.0,1.0,400,1.0,800,1.0,1.0,169,no_gap
 RED,Red Carpet,transit_stop,478.0,1.0,1.0,400,1.0,800,1.0,1.0,29,no_gap
@@ -2010,15 +2010,15 @@ SCE,Scenic Acres,playground|private,2904.0,0.0,0.9566,400,1.0,800,,0.9566,213,no
 SCE,Scenic Acres,park|city,2904.0,0.0,1.0,400,1.0,800,,1.0,58,no_gap
 SCE,Scenic Acres,park|private,2904.0,0.0,1.0,400,1.0,800,,1.0,58,no_gap
 SET,Seton,playground,5545.0,2657.0,0.4301,400,0.7084,800,0.6349,0.2464,363,gap_check
-SET,Seton,park,5545.0,2657.0,1.0,400,1.0,800,1.0,1.0,98,no_gap
+SET,Seton,park,5545.0,2657.0,1.0,400,1.0,800,1.0,1.0,90,no_gap
 SET,Seton,transit_stop,5545.0,2657.0,0.8514,400,0.9735,800,0.7219,0.9712,154,no_gap
 SET,Seton,community_centre,5545.0,2657.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap_check
 SET,Seton,rec_centre,5545.0,2657.0,1.0,2000,1.0,5000,1.0,1.0,1266,no_gap
 SET,Seton,library,5545.0,2657.0,0.9913,2000,1.0,5000,0.9902,0.9922,1437,no_gap
 SET,Seton,playground|city,5545.0,2657.0,0.3729,400,0.708,800,0.5518,0.2123,410,gap_check
 SET,Seton,playground|private,5545.0,2657.0,0.4301,400,0.7084,800,0.6349,0.2464,363,gap_check
-SET,Seton,park|city,5545.0,2657.0,1.0,400,1.0,800,1.0,1.0,98,no_gap
-SET,Seton,park|private,5545.0,2657.0,1.0,400,1.0,800,1.0,1.0,98,no_gap
+SET,Seton,park|city,5545.0,2657.0,1.0,400,1.0,800,1.0,1.0,90,no_gap
+SET,Seton,park|private,5545.0,2657.0,1.0,400,1.0,800,1.0,1.0,90,no_gap
 SHG,Shaganappi,playground,1223.0,265.0,1.0,400,1.0,800,1.0,1.0,223,no_gap
 SHG,Shaganappi,park,1223.0,265.0,0.9926,400,1.0,800,1.0,0.9894,220,no_gap
 SHG,Shaganappi,transit_stop,1223.0,265.0,1.0,400,1.0,800,1.0,1.0,122,no_gap
@@ -2090,15 +2090,15 @@ SIL,Silver Springs,playground|private,3521.0,2.0,0.889,400,1.0,800,1.0,0.8889,22
 SIL,Silver Springs,park|city,3521.0,2.0,1.0,400,1.0,800,1.0,1.0,81,no_gap
 SIL,Silver Springs,park|private,3521.0,2.0,1.0,400,1.0,800,1.0,1.0,81,no_gap
 SVO,Silverado,playground,3371.0,397.0,0.8882,400,1.0,800,0.9975,0.9985,191,no_gap
-SVO,Silverado,park,3371.0,397.0,1.0,400,1.0,800,1.0,1.0,70,no_gap
+SVO,Silverado,park,3371.0,397.0,1.0,400,1.0,800,1.0,1.0,71,no_gap
 SVO,Silverado,transit_stop,3371.0,397.0,0.8796,400,1.0,800,0.9773,0.9904,129,no_gap
 SVO,Silverado,community_centre,3371.0,397.0,0.0,800,0.0,1600,0.0,0.0,>1600,gap
 SVO,Silverado,rec_centre,3371.0,397.0,0.426,2000,1.0,5000,0.4181,0.4877,2017,gap
 SVO,Silverado,library,3371.0,397.0,0.4112,2000,1.0,5000,0.4181,0.4685,2031,gap
 SVO,Silverado,playground|city,3371.0,397.0,0.6903,400,0.8253,800,0.4232,0.8296,269,no_gap
 SVO,Silverado,playground|private,3371.0,397.0,0.8882,400,1.0,800,0.9975,0.9985,191,no_gap
-SVO,Silverado,park|city,3371.0,397.0,0.9985,400,1.0,800,1.0,0.9981,86,no_gap
-SVO,Silverado,park|private,3371.0,397.0,1.0,400,1.0,800,1.0,1.0,70,no_gap
+SVO,Silverado,park|city,3371.0,397.0,1.0,400,1.0,800,1.0,1.0,84,no_gap
+SVO,Silverado,park|private,3371.0,397.0,1.0,400,1.0,800,1.0,1.0,71,no_gap
 SKR,Skyview Ranch,playground,6657.0,936.0,0.97,400,1.0,800,0.9893,0.9663,185,no_gap
 SKR,Skyview Ranch,park,6657.0,936.0,1.0,400,1.0,800,1.0,1.0,66,no_gap
 SKR,Skyview Ranch,transit_stop,6657.0,936.0,0.9986,400,1.0,800,0.9904,1.0,125,no_gap
