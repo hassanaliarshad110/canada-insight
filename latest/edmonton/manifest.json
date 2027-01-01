@@ -1,6 +1,6 @@
 {
  "city": "edmonton",
- "built_at": "2026-12-31T19:27:03Z",
+ "built_at": "2027-01-01T19:32:21Z",
  "version": "0.5.0",
  "files": [
   "access.json",
@@ -22,8 +22,8 @@
   "wards.geojson"
  ],
  "sha256": {
-  "access.json": "e5b7e968dad5fd4070e53f7ab4056f7be7c0317bc4631c77cc38621cb9206c31",
-  "access_by_area.csv": "ddd12852201b245b0cc0900fff8634a262f473162923752df7b6d22b394b6783",
+  "access.json": "bb568d08173129392192c421c37d0ece96579c31a9cfccb57d797eee6f0b26d7",
+  "access_by_area.csv": "d1318098eaff25d6f286f2cf2e45ec1d729155a99b47b23baa210395ec568315",
   "amenities/community_centre.geojson": "d37f5bbd5200807c74889060e05219a3e241943b8299507bc17a1ef26cb976ab",
   "amenities/library.geojson": "d4221d17af168c06b1fd173544ba2349b34334ef7c18cc325880a04959ad02bd",
   "amenities/park-city.geojson": "5ada3c8da9d308b95caa97a98aa9d0976abd29bc232f2ce8b007553584586221",
@@ -35,9 +35,9 @@
   "amenities/rec_centre.geojson": "5a45a6c4f92fa8c3899b3816d1b7cb8599005a5f9c2804aae87954139637cf3b",
   "amenities/transit_stop.geojson": "6b15537a9ce4b0878f290fd216bd45a4f9fa32f152a91eb4f951f5043a1d5886",
   "areas.geojson": "48a47849b363cb5e9ba1e435e5090f2768704620d34ed7d475e3024fd3be73f5",
-  "osm_features.json": "20ef5675518584442fff8c2dd32a87e27186596cb3b9616d46c7f349c51a65bb",
-  "quality.json": "78806defcf1644f36a177433ec20aa42741a778a768836443fe4031e333a5030",
-  "sources.json": "37e788a41a05c1567d2f1bb9f70ff48f5b0eb72486235b574e2ef8500a786041",
+  "osm_features.json": "80a5f6c979ed5a8694600cf32b59aadf66de4ffc33f73b374f497c53fba32ec5",
+  "quality.json": "11c16ae8b404db92aa54bd75d9e057beb355e6f8e08c0487bc428c92abe50627",
+  "sources.json": "291e6faa543ccf739bdda29ce7098328f40de00299ea22cad3d40ebddbf268f3",
   "wards.geojson": "c54d88ab04fd1a0e0d74579720a30ca535e755546234f9ce25a49e0062b46704"
  }
 }
