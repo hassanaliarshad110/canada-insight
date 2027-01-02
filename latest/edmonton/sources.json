@@ -1,6 +1,6 @@
 {
  "city": "edmonton",
- "built_at": "2027-01-01T19:32:21Z",
+ "built_at": "2027-01-02T17:59:22Z",
  "sources": [
   {
    "id": "edmonton.areas",
@@ -14,7 +14,7 @@
    "unit": "one neighbourhood boundary",
    "limitations": [],
    "publisher_updated": "2026-12-28",
-   "fetched_at": "2027-01-01T19:24:42Z",
+   "fetched_at": "2027-01-02T17:53:32Z",
    "rows": 407,
    "query": null,
    "sha256": "2eee88cc0102a89a51576051bc057118dd557530954449ddb408e975c65bf8a9",
@@ -34,7 +34,7 @@
    "unit": "one ward boundary",
    "limitations": [],
    "publisher_updated": "2026-12-28",
-   "fetched_at": "2027-01-01T19:24:43Z",
+   "fetched_at": "2027-01-02T17:53:34Z",
    "rows": 12,
    "query": null,
    "sha256": "216a26b3282247c812fb4f7e280a9da8bf2d1b48a6f498b0eea782084b6ddd00",
@@ -50,11 +50,11 @@
    "api": "https://data.edmonton.ca/resource/dkk9-cj3x.json",
    "licence": "City of Edmonton Open Data Terms of Use",
    "coverage": "whole city",
-   "period": "current roll (read 2027-01-01)",
+   "period": "current roll (read 2027-01-02)",
    "unit": "one property",
    "limitations": [],
    "publisher_updated": "2026-12-28",
-   "fetched_at": "2027-01-01T19:24:45Z",
+   "fetched_at": "2027-01-02T17:53:35Z",
    "rows": 420721,
    "query": "year_built IS NOT NULL",
    "sha256": "1033bdb6b95beded2d5275321d95976ac320e8753e1bb619fc3b2176d33e5004",
@@ -70,14 +70,14 @@
    "api": "https://data.edmonton.ca/resource/q7d6-ambg.json",
    "licence": "City of Edmonton Open Data Terms of Use",
    "coverage": "whole city",
-   "period": "current roll (read 2027-01-01)",
+   "period": "current roll (read 2027-01-02)",
    "unit": "one assessed residential property (a house, a townhouse, a condominium unit or an apartment building)",
    "limitations": [
     "Apartment buildings are one account each; their homes are estimated from gross floor area at 185 m\u00b2 per home, calibrated on 2021 Census households (checked in apartment neighbourhoods such as Downtown and W\u00eehkw\u00eant\u00f4win).",
     "Properties assessed under $40,000 are left out (mostly parking stalls and storage units)."
    ],
    "publisher_updated": "2026-12-28",
-   "fetched_at": "2027-01-01T19:26:14Z",
+   "fetched_at": "2027-01-02T17:54:30Z",
    "rows": 370919,
    "query": "tax_class in('Residential','Other Residential') AND assessed_value >= 40000",
    "sha256": "768e5a4e1f970540e0fc05b37af1534d135cd3cd8ccad101a83c7d37e166b3a3",
@@ -103,7 +103,7 @@
     "City-maintained playgrounds; school and other playgrounds come from OpenStreetMap where mapped."
    ],
    "publisher_updated": "2026-12-28",
-   "fetched_at": "2027-01-01T19:27:47Z",
+   "fetched_at": "2027-01-02T17:55:09Z",
    "rows": 661,
    "query": null,
    "sha256": "fb58699760e402cf574d3e5a57067329499ce36609b44594d5183d3554acfd84",
@@ -125,7 +125,7 @@
     "Active parks of every class, from pocket parks to natural areas and river valley parks."
    ],
    "publisher_updated": "2026-12-28",
-   "fetched_at": "2027-01-01T19:27:49Z",
+   "fetched_at": "2027-01-02T17:55:10Z",
    "rows": 1120,
    "query": "status='Active' AND class not in('PUL','Unknown','Other Land Type')",
    "sha256": "b65da4d16807a0357d433248231137bad5cbb94d618f8381e33f2a414b1d6dc3",
@@ -147,7 +147,7 @@
     "Bus and LRT stops in the current timetable; how often they are served is not measured yet."
    ],
    "publisher_updated": "2026-12-10",
-   "fetched_at": "2027-01-01T19:27:53Z",
+   "fetched_at": "2027-01-02T17:55:13Z",
    "rows": 6638,
    "query": "location_type = 0",
    "sha256": "1d82db8894fa94c5f256d86c3343e761acbc5e207d523227e0edf207c0d957d5",
@@ -169,7 +169,7 @@
     "Community league halls as listed by the City; programs and opening hours are not measured."
    ],
    "publisher_updated": "2026-12-28",
-   "fetched_at": "2027-01-01T19:27:54Z",
+   "fetched_at": "2027-01-02T17:55:17Z",
    "rows": 141,
    "query": null,
    "sha256": "a7424c6dada0993e5a1425edc92cadd79b4c3ea51b206664ceb99d63c76ac678",
@@ -190,8 +190,8 @@
    "limitations": [
     "City recreation, leisure and fitness centres (19); arenas, outdoor pools and sports fields are left out."
    ],
-   "publisher_updated": "2027-01-01",
-   "fetched_at": "2027-01-01T19:27:55Z",
+   "publisher_updated": "2027-01-02",
+   "fetched_at": "2027-01-02T17:55:18Z",
    "rows": 19,
    "query": "facility_type='Recreation Centre'",
    "sha256": "e5073e8ec7e8f425374aabf8e5cc1947b8512e605121698b181c09d0451102fa",
@@ -213,7 +213,7 @@
     "Edmonton Public Library branches."
    ],
    "publisher_updated": "2026-12-30",
-   "fetched_at": "2027-01-01T19:27:56Z",
+   "fetched_at": "2027-01-02T17:55:19Z",
    "rows": 22,
    "query": null,
    "sha256": "6081059fff1fbc5cd05b1083427f8cb6234d402caffa969ad070acb8a0951cc2",
@@ -236,10 +236,10 @@
     "Only features not already in the city's inventory are added (matching rules in the method)."
    ],
    "publisher_updated": "2027-01-01",
-   "fetched_at": "2027-01-01T19:27:57Z",
-   "rows": 2089,
+   "fetched_at": "2027-01-02T17:55:21Z",
+   "rows": 422,
    "query": null,
-   "sha256": "cd0a5b58c2c45ac62324714cf5d581472264951789edb537e3943e378c21339d",
+   "sha256": null,
    "transformations": [
     "matched against the city's own playgrounds and park sites; duplicates and features outside every community left out"
    ]
@@ -260,7 +260,7 @@
     "Neighbourhoods renamed, renumbered or split since the census (for example Oliver, now W\u00eehkw\u00eant\u00f4win) are matched by the census-day boundary: their residents go to today's neighbourhoods in proportion to the homes inside it that were built before 2021."
    ],
    "publisher_updated": "2023-09-27",
-   "fetched_at": "2027-01-01T19:30:34Z",
+   "fetched_at": "2027-01-02T17:58:12Z",
    "rows": 557,
    "query": null,
    "sha256": "d2892441b1393f518b6ffe301e559f57d2a290b3a77906bbc97c0050169e9493",
@@ -285,7 +285,7 @@
    "unit": "one neighbourhood",
    "limitations": [],
    "publisher_updated": "2023-06-23",
-   "fetched_at": "2027-01-01T19:30:36Z",
+   "fetched_at": "2027-01-02T17:58:18Z",
    "rows": 403,
    "query": null,
    "sha256": null,
@@ -307,7 +307,7 @@
     "An estimate: no population figure between Censuses is published by neighbourhood."
    ],
    "publisher_updated": null,
-   "fetched_at": "2027-01-01T19:30:36Z",
+   "fetched_at": "2027-01-02T17:58:18Z",
    "rows": 325,
    "query": null,
    "sha256": null,
